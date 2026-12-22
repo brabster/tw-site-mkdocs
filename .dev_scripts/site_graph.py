@@ -4,6 +4,7 @@ import argparse
 import json
 import sys
 import tomllib
+from http.client import HTTPException
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -156,7 +157,7 @@ def check_links(graph, anchors, site_dir, external=False, timeout=10):
             request = Request(target, headers={"User-Agent": "site-link-checker/1.0"})
             with urlopen(request, timeout=timeout):
                 pass
-        except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
+        except (HTTPError, URLError, HTTPException, TimeoutError, ValueError, OSError) as exc:
             issues.append(f'{", ".join(sorted(sources))}: {target}: {exc}')
     return issues
 

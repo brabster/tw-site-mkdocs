@@ -1,6 +1,7 @@
 import sys
 import tempfile
 import unittest
+from http.client import InvalidURL
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import URLError
@@ -116,6 +117,13 @@ class SiteGraphTests(unittest.TestCase):
         self.assertNotIn("/posts/third/", {item["page"] for item in related})
         with self.assertRaises(ValueError):
             related_pages(graph, "/unknown/")
+
+    def test_external_check_reports_malformed_http_urls(self):
+        graph, anchors = self.graph()
+        with patch("site_graph.urlopen", side_effect=InvalidURL("invalid port")):
+            issues = check_links(graph, anchors, self.site, external=True)
+        self.assertEqual(len(issues), 1)
+        self.assertIn("invalid port", issues[0])
 
     def test_requires_built_site(self):
         with self.assertRaises(ValueError):
