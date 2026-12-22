@@ -1,4 +1,4 @@
 [build]
-    command = "zensical build --strict && python3 .dev_scripts/postprocess_rss.py"
+    command = "zensical build --strict && python3 .dev_scripts/postprocess_rss.py && python3 .dev_scripts/site_graph.py build --output site/link-graph.json"
     publish = "site"
     environment = { PYTHON_VERSION = "3" }
