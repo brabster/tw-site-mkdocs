@@ -81,7 +81,7 @@ I couldn't find any functions I could call from BigQuery to process semver const
 </figure>
 
 
-You'll find the [functions and documentation](hthttps://github.com/brabster/pypi_vulnerabilities/blob/a0d55e20b88ccde4036c6d053abbf0cdb86a6b41/macros/ensure_udfs.sql) with [tests](https://github.com/brabster/pypi_vulnerabilities/tree/a0d55e20b88ccde4036c6d053abbf0cdb86a6b41/tests) in the repo - if you want to use them can call them directly in BigQuery from dataset `pypi-vulnerabilities.pypi_vulnerabilities_us` as per the following example.
+You'll find the [functions and documentation](https://github.com/brabster/pypi_vulnerabilities/blob/a0d55e20b88ccde4036c6d053abbf0cdb86a6b41/macros/ensure_udfs.sql) with [tests](https://github.com/brabster/pypi_vulnerabilities/tree/a0d55e20b88ccde4036c6d053abbf0cdb86a6b41/tests) in the repo - if you want to use them can call them directly in BigQuery from dataset `pypi-vulnerabilities.pypi_vulnerabilities_us` as per the following example.
 
 The function `matches_multi_spec(specs, package_version)` is used once, in [downloads_with_vulnerabilities](https://github.com/brabster/pypi_vulnerabilities/blob/a0d55e20b88ccde4036c6d053abbf0cdb86a6b41/models/downloads_with_vulnerabilities.sql#L8).
 
