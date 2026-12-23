@@ -9,6 +9,8 @@ categories:
 
 Setting up Change Data Capture from Aurora Serverless PostgreSQL to S3 via the AWS DMS service. I'll walk through the demo setup, using the venerable Northwind dataset, calling out the problems and solutions on the way. The next post in this series will show the challenges we hit trying to work with this kind of CDC data and how we dealt with them.
 
+For the full reading order, see the [change data capture guide](../../guides/change-data-capture.md).
+
 --8<-- "ee.md"
 
 <!-- more -->
@@ -199,6 +201,8 @@ Within each directory (feels odd typing that, we used to call them prefixes) is 
 ## Next time
 
 Running some transactions through the system to capture the DMS output. Then we can talk about the challenges it presents and the solutions my team and I came up with.
+
+Continue with [exploring transactions in change data capture](../2024-05-28-exploring-transactions-in-cdc/index.md).
 
 --8<-- "blog-feedback.md"
 

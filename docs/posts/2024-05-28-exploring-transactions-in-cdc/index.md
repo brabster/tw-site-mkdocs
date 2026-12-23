@@ -182,4 +182,6 @@ Ordering by `transaction_sequence_number DESC` I get the most recent statements 
 
 I've set up a CDC system, run some transactions through it, and set up Athena to query the raw data. I've seen how some metadata fields `cdc_operation`, `transaction_commit_timestamp` and `transaction_sequence_number` work with source database statements and transactions. Next time, I'll get on with sharing the kinds of challenges, along with my solutions, that come up with using this data to solve real problems.
 
+Continue with [disambiguating transactions in change data capture](../2024-06-04-disambiguating-transactions-in-change-data-capture/index.md).
+
 --8<-- "blog-feedback.md"
