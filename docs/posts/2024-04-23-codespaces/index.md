@@ -120,4 +120,6 @@ This obvious-in-hindsight discovery opens the possibility I gave up on years ago
 
 I've used codespaces with a couple of projects now, including writing this post, and had no problems that weren't covered by the documentation. I'll be putting out a bit of how-to content, but for now, I've recorded a [5-minute video to give you a taste of the real-world Codespaces experience](https://youtu.be/88sPBtJp6gA?feature=shared) for the short on time!
 
+**Update June 2025:** After a year of using Codespaces, I shared [what worked and what didn't](../2025-06-07-my-year-with-github-codespaces/index.md).
+
 --8<-- "blog-feedback.md"
