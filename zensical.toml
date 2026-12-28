@@ -4,7 +4,7 @@ site_description = "Tempered Works shares practical experience in software devel
 site_url = "https://tempered.works/"
 site_author = "brabster"
 copyright = """
-Copyright &copy; 2018 - 2024 Paul Brabban.
+Copyright &copy; 2018 - 2026 Paul Brabban.
 Views expressed are my own and may not represent those of my employer or other associated entity.
 """
 extra_css = ["stylesheets/extra.css"]
@@ -40,10 +40,12 @@ link = "https://www.linkedin.com/in/paulbrabban"
 [[project.extra.social]]
 icon = "fontawesome/solid/paper-plane"
 link = "mailto:paul@tempered.works"
+name = "Email Paul"
 
 [[project.extra.social]]
 icon = "material/rss"
-link = "feed_rss_created.xml"
+link = "/feed_rss_created.xml"
+name = "RSS feed"
 
 [project.plugins.blog]
 blog_dir = "."
