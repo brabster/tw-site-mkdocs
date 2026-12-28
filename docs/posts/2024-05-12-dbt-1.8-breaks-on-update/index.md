@@ -1,4 +1,5 @@
 ---
+description: "A dbt 1.8 upgrade can fail with a missing dbt.adapters.factory module. Here is the clean reinstall that fixed it and what changed for adapters."
 title: dbt 1.8 breaks on update
 date: 2024-05-12
 categories:

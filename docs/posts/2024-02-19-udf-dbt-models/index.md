@@ -1,4 +1,5 @@
 ---
+description: "Treat SQL user-defined functions as dbt models with a custom materialisation, enabling references, tests, documentation and parallel deployment."
 title: Materialized UDFs in a dbt World
 date: 2024-02-19
 categories:

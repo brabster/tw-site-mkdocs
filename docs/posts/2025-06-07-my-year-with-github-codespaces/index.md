@@ -1,4 +1,5 @@
 ---
+description: "After a year using GitHub Codespaces as my only development environment, I weigh easier onboarding and isolation against network and billing snags."
 title: GitHub Codespaces, one year later
 date: 2025-06-07
 categories:

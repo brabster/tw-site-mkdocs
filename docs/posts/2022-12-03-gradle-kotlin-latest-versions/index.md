@@ -1,4 +1,5 @@
 ---
+description: "Use Gradle's versions plugin to find newer Kotlin dependencies, then explore why filtering for stable releases proves trickier than expected."
 title: Latest Stable Versions with Kotlin and Gradle
 date: 2022-12-03
 category: DevOps

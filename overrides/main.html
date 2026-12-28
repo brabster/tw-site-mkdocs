@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{# Generated listings without their own descriptions can use search-engine snippets. #}
+{% block site_meta %}
+  {% set metadata = super() %}
+  {% if not page or not page.meta or not page.meta.description or (page.canonical_url and "/page/" in page.canonical_url) %}
+    {% set description = (page.meta.description if page and page.meta and page.meta.description else config.site_description) %}
+    {{ metadata | replace('<meta name="description" content="' ~ (description | e) ~ '">', '') }}
+  {% else %}
+    {{ metadata }}
+  {% endif %}
+{% endblock %}

@@ -1,4 +1,5 @@
 ---
+description: "When should teams check software dependencies for vulnerabilities? Compare checks on every push, scheduled scans, and alerts from services."
 title: Checking your Dependencies
 date: 2020-12-03
 categories:

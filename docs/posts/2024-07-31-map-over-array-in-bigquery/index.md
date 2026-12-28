@@ -1,4 +1,5 @@
 ---
+description: "Learn to map and filter BigQuery arrays with UNNEST and ARRAY subqueries, including transforming words and returning structured values."
 title: Map over an array in BigQuery
 date: 2024-07-31
 categories:

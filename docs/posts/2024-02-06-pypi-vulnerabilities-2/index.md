@@ -1,4 +1,5 @@
 ---
+description: "Build a history of Safety vulnerability records in BigQuery, turn snapshots into date ranges, and work around sandbox partition expiry."
 title: Safety First
 date: 2024-02-06
 categories:

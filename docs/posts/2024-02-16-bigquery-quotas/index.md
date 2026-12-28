@@ -1,4 +1,5 @@
 ---
+description: "Find BigQuery's maximum-bytes-billed setting and set project or user quotas to limit query spending over time, not just per query."
 title: The BigQuery Safety Net
 date: 2024-02-16
 categories:

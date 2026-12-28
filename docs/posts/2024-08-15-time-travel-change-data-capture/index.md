@@ -1,4 +1,5 @@
 ---
+description: "Use LEAD window functions to add end timestamps to change records, then query the exact state of a row at any point in time."
 title: Time travelling with change data capture
 date: 2024-08-18
 categories:

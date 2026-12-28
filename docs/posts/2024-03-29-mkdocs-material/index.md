@@ -1,4 +1,5 @@
 ---
+description: "Why this blog moved from Gatsby and Hugo to MkDocs Material, comparing authoring friction, accessibility, performance and project support."
 title: Now on mkdocs-material
 date: 2024-03-29
 categories:

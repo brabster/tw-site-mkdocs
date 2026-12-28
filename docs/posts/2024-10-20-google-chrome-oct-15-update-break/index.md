@@ -1,4 +1,5 @@
 ---
+description: "A Chrome update broke GitHub Codespaces and other sites when JavaScript JIT was disabled. Find the setting, workaround and later explanation."
 title: Google Chrome Oct 15 update broke GitHub Codespaces
 date: 2024-10-27
 ---

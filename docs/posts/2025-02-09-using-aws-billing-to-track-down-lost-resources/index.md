@@ -1,4 +1,5 @@
 ---
+description: "Track down unexpected AWS charges by comparing Cost Explorer views for service, usage type and API operation, even when resources are hard to find."
 title: Using AWS billing to track down lost resources
 date: 2025-02-09
 categories:

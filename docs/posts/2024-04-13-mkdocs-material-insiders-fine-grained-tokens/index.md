@@ -1,4 +1,5 @@
 ---
+description: "Use a fork and fine-grained GitHub access token to install mkdocs-material-insiders without granting a classic token broad repository access."
 title: Fine-Grained GitHub Access Tokens with mkdocs-material-insiders
 date: 2024-04-13
 categories:

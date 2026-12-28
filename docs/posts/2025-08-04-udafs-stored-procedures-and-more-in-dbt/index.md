@@ -1,4 +1,5 @@
 ---
+description: "Extend dbt with custom materialisations for UDAFs and stored procedures, capture procedure outputs in tables and test them like other models."
 title: UDAFs, stored procedures and more in dbt
 date: 2025-08-04
 categories:
