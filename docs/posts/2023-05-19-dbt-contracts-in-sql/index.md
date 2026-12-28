@@ -218,6 +218,8 @@ I'm in two minds about using `ref`. Consumers can't directly use your `ref`s. By
 A more flexible and powerful approach would have a separate repo for your contract tests.
 It's more to setup and manage, but gives access to the full capabilities and ease of use of dbt for contracts. Your consumers can define their queries as models and then make fine-grained assertions for them. You can deploy their models into a separate, suitably permissioned schema or database where they can be inspected for additional diagnostic capabilities.
 
+I later tried these ideas with a team protecting dashboards, as described in my [visualisation contracts field report](../2023-09-30-dbt-contracts-field-report/index.md).
+
 > edited 2023-06-14 for clarity and added commentary on use of `ref`
 
 [^nomenclature]: I use the less common term [`relation`](https://en.wikipedia.org/wiki/Relation_(database)) rather than `view` or `table` because a `relation` isn't specific and could be eitherI avoid `model` as it is a dbt-specific implementation detail rather than the interface consumers actually interact with.
