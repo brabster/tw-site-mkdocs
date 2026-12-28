@@ -219,6 +219,8 @@ It's more to setup and manage, but gives access to the full capabilities and eas
 
 > edited 2023-06-14 for clarity and added commentary on use of `ref`
 
+**Update October 2023:** I later tried these ideas with a team working on dashboards. Read the [visualisation contracts field report](../2023-09-30-dbt-contracts-field-report/index.md) to see what we learned.
+
 [^nomenclature]: I use the less common term [`relation`](https://en.wikipedia.org/wiki/Relation_(database)) rather than `view` or `table` because a `relation` isn't specific and could be eitherI avoid `model` as it is a dbt-specific implementation detail rather than the interface consumers actually interact with.
 
 [^rigged]: No, I didnt rig the tests. Made the change and the tests just all passed. Surprised me too, but it was quite useful for this post!

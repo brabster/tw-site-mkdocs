@@ -15,6 +15,8 @@ My AWS bill was higher than I expected, and it wasn't immediately clear what was
 
 I'd been running an [RDS + DMS CloudFormation stack](https://github.com/brabster/northwind_dms_cdc/tree/main/cloudformation) for a few months as part of my CDC writing. Expect a post at some point going over the obvious and more subtle costs involved. When I tore the stack down in January 2025, I was still getting a bill of a couple of dollars a day and I wasn't sure why.
 
+For the setup behind this investigation, see [change data capture with AWS DMS](../2024-05-21-cdc-with-aws-dms/index.md). For another cloud cost story, see how I used [BigQuery quotas to limit query costs](../2024-02-16-bigquery-quotas/index.md).
+
 <figure markdown="span">
  ![Screenshot of the AWS console homepage billing section on my account on 2024-02-09](./assets/aws_billing_console.webp)
  <figcaption>Cost and usage report showing current month costs at $14.45 and forecasted end costs at $64.68. Includes bar chart of various service costs across five months.</figcaption>

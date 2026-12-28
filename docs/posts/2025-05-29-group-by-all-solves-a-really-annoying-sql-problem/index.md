@@ -53,7 +53,7 @@ GROUP BY 1, 2, 3, 4, 5, 6, 7, 8, 9, i.indnatts
 
 ## The good solution
 
-[On 23 May 2024, Google made `GROUP BY ALL` generally available](https://cloud.google.com/bigquery/docs/release-notes#May_13_2025), and I totally missed it. Now, I can just say what I mean :tada:.
+[On 13 May 2025, Google made `GROUP BY ALL` generally available](https://cloud.google.com/bigquery/docs/release-notes#May_13_2025), and I totally missed it. Now, I can just say what I mean :tada:.
 
 ```sql
 SELECT
