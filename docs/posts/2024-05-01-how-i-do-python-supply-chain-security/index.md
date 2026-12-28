@@ -1,4 +1,5 @@
 ---
+description: "Data practitioners can reduce Python supply-chain risk with isolated workspaces, lean dependencies, automatic updates and vulnerability scans."
 title: How I do Python data supply chain security
 date: 2024-05-01
 categories:

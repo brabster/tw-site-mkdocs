@@ -3,7 +3,7 @@ title: Writing on the Dunnhumby Engineering Blog
 date: 2018-10-21
 categories:
     - insights
-description: I've authored a couple of articles on the Dunnhumby engineering blog.
+description: "A look at two articles written for Dunnhumby's engineering blog, plus the author's experience publishing technical writing on Medium."
 ---
 
 [Dunnhumby](https://www.dunnhumby.com) is a retail data science company that I've been working with lately.

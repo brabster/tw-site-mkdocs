@@ -1,4 +1,5 @@
 ---
+description: "A Packer build of Fedora 31 failed with a confusing installer error. The fix was to give the virtual machine more memory."
 title: Packer & Fedora Gotchas
 date: 2019-11-07
 categories:

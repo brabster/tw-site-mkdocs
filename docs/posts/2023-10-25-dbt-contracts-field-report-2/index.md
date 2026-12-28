@@ -1,4 +1,5 @@
 ---
+description: "A short draft considers how SQL data contracts might protect scheduled snapshot reports and capture expectations that are easy to overlook."
 title: 'TBC'
 date: 2023-10-25
 draft: true

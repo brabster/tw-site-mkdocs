@@ -1,4 +1,5 @@
 ---
+description: "Why automate a laptop build? Explore how repeatable reinstalls improve security, compliance, software supply-chain clarity and recovery time."
 title: Why I Automated My Laptop Build
 date: 2024-02-27
 categories:

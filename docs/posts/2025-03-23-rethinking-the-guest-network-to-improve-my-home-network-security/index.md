@@ -1,4 +1,5 @@
 ---
+description: "Make your Wi-Fi guest network the default to limit device-to-device risk, and reserve a separate network for devices that need local access."
 title: Rethinking the guest network to improve my home network security
 date: 2025-03-23
 categories:

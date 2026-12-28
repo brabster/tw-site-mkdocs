@@ -1,4 +1,5 @@
 ---
+description: "Could cloud-based GitHub Codespaces reduce the risks of running unfamiliar code locally? A real-world look at isolation, workflow and limits."
 title: Why Try Codespaces?
 date: 2024-04-23
 categories:

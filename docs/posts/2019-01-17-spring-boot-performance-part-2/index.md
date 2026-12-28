@@ -3,7 +3,7 @@ title: Performance with Spring Boot and Gatling (Part 2)
 date: 2019-01-17
 categories:
     - performance
-description: Tracking down a performance problem - (Threads | Sessions | Passwords)?
+description: "Follow the Spring Boot and Gatling investigation to its cause: bcrypt password checks, then compare the performance trade-offs of the fix."
 ---
 
 In [Part 1](../2019-01-07-spring-boot-performance-part-1/index.md), we built a simple Spring Boot webapp and demonstrated a surprising performance problem.
