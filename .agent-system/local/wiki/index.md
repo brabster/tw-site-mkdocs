@@ -40,6 +40,10 @@ cannot find an unlinked relationship between differently categorised posts.
    reviewed and what remains uncertain instead of treating a stale index as
    authoritative. A temporary set of source-based summaries is enough to start;
    add a persistent index or dependency only if this becomes impractical.
+6. Record substantive changes to published content or reading guides in
+   [the change log](../../../docs/change-log.md), dated and linked to the
+   affected pages and, where useful, the change diff. Keep routine typo fixes
+   out of the log.
 
 An external model such as Gemini can help compare batches, but check its current
 context and upload limits, terms, retention, access controls and permitted use
