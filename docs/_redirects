@@ -5,6 +5,11 @@
 /blog/index.xml /feed_rss_created.xml
 /feed-rss-created.xml /feed_rss_created.xml
 
+/posts/2024/06/12/breaking-cdc-with-primary-keys/ /posts/2024/06/12/breaking-change-data-capture-with-primary-keys/ 301
+/posts/2024/06/12/breaking-cdc-with-primary-keys /posts/2024/06/12/breaking-change-data-capture-with-primary-keys/ 301
+/posts/2020-05-23-helm-charts-for-argo-workflows /posts/2020/05/23/helm-charts-for-argo-workflows/ 301
+/posts/2020-05-23-helm-charts-for-argo-workflows/ /posts/2020/05/23/helm-charts-for-argo-workflows/ 301
+
 /posts/2024-03-23-irresponsible-expertise-install-python-package/ /posts/2024/03/23/irresponsible-expertise---python-packages/
 /posts/2024-03-01-automated-laptop-build-conclusion/ /posts/2024/03/02/living-with-an-automated-laptop-build/
 /posts/2024-02-27-automated-laptop-build-intro/ /posts/2024/02/27/why-i-automated-my-laptop-build/
