@@ -23,9 +23,17 @@ some HTTP responses may indicate restrictions on automated clients. Check
 failures in a browser or another network before changing a link: a failure does
 not necessarily mean the destination is broken. Exit status is 0 for no
 failures, 1 for destinations needing review and 2 for an input or configuration
-error. This is a manual review tool, not a deployment gate.
+error. This is a review tool, not a deployment gate.
 Run it only on trusted site content: requests follow redirects and use the
 network access available to the machine running the checker.
+
+On pull requests, the independent **External links** GitHub Actions workflow
+builds the site and runs the check. Open its check details from the PR's
+**Checks** tab to see the job summary; the full report is also available as
+the `external-links` workflow artifact. Link failures do not fail the workflow
+or block deployment. Build and checker errors are reported as workflow failures;
+the checker is stopped after 15 minutes, so its report may be incomplete.
+The workflow can also be started manually from the Actions tab.
 
 The scan covers `href` on anchors, image-map areas and link elements, plus
 `src` on images, scripts, iframes, audio, video, source, track and embed
