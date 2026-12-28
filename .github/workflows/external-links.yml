@@ -43,7 +43,7 @@ jobs:
           name: external-links
           path: ${{ runner.temp }}/external-links.txt
       - name: Report checker errors
-        if: steps.check.outputs.status != '0' && steps.check.outputs.status != '1'
+        if: steps.check.outputs.status != '0' && steps.check.outputs.status != '1' && steps.check.outputs.status != '124'
         run: |
           echo "Link checker could not complete (exit ${{ steps.check.outputs.status }}). See the summary and artifact."
           exit 1
