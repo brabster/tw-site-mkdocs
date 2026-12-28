@@ -6,7 +6,7 @@ categories:
     - insights
 ---
 
-![The Trino issue that makes row aggregations so much easier to work with](./assets/row_subqueries.webp)
+![The Trino issue that makes row aggregations so much easier to work with](./assets/row_subqueries.webp){ width=611 height=188 }
 
 There is more than one way to build a `ROW` in AWS Athena and the underlying Trino engine. It turns out I was doing it the verbose, brittle and really annoying way. Row subqueries are so much better!
 

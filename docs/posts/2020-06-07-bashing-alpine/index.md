@@ -7,7 +7,7 @@ categories:
 ---
 
 <figure markdown="span">
-  ![A bear, lying on its side facepalming](./bradley-howington-P6rYiIgGT6k-unsplash.webp)
+  ![A bear, lying on its side facepalming](./bradley-howington-P6rYiIgGT6k-unsplash.webp){ width=1024 height=603 }
   <figcaption>Photo by https://unsplash.com/@bradleyhowington</figcaption>
 </figure>
 
