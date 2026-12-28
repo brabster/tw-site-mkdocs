@@ -1,4 +1,5 @@
 ---
+description: "See how inserts, updates and deletes appear in AWS DMS change data capture, and how commit timestamps and sequence numbers reveal transaction order."
 title: Exploring transactions in change data capture
 date: 2024-05-28
 categories:

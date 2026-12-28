@@ -1,4 +1,5 @@
 ---
+description: "Test how pip's --extra-index-url can install a higher-version malicious package, with scenarios, test packages and safer private-index options."
 title: How to get pwned with --extra-index-url
 date: 2025-12-06
 categories:

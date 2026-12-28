@@ -1,4 +1,5 @@
 ---
+description: "Test what happens when installing Python source packages and wheels to see how setup.py can run code, and why disabling it is no silver bullet."
 title: How Bad is setup.py?
 date: 2024-03-31
 categories:

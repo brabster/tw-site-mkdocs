@@ -1,4 +1,5 @@
 ---
+description: "A hands-on BigQuery demo shows how VPC Service Controls can block data exfiltration from a project to an attacker-controlled destination."
 title: Preventing data theft with GCP service controls
 date: 2024-07-06
 categories:

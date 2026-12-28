@@ -1,4 +1,5 @@
 ---
+description: "Stop repeating selected columns in SQL GROUP BY clauses. See how GROUP BY ALL works in BigQuery and which other platforms support it."
 title: GROUP BY ALL solves a really annoying SQL problem
 date: 2025-05-29
 ---

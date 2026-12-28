@@ -1,4 +1,5 @@
 ---
+description: "A BigQuery example shows how to test stored procedures with input cases, output variables and explicit failures, then considers state changes."
 title: Testing stored procedures
 date: 2025-01-18
 categories:

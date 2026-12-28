@@ -1,4 +1,5 @@
 ---
+description: "Explore PyPI download and Safety vulnerability data with BigQuery and dbt, including the work needed to prepare large datasets for analysis."
 title: Analysing PyPI Downloads
 date: 2024-01-19
 categories:

@@ -3,7 +3,7 @@ title: Setting up this site with GatsbyJS and Netlify
 date: 2018-08-19
 categories:
   - operations
-description: GatsbyJS is a GraphQL and React-based static site generator that aims to produce really fast sites. Here's what happened when I used it to set up the tempered.works website on Netlify.
+description: "A hands-on account of building the Tempered Works website with Gatsby and Netlify, including GraphQL, security headers, performance and hosting."
 ---
 
 ![No better time to grab an old Geocities-style under construction gif...](under-construction.gif)

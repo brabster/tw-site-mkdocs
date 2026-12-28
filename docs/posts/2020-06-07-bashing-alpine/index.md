@@ -1,4 +1,5 @@
 ---
+description: "An Alpine Docker build says a copied Bash script is missing. The real issue is the absent Bash interpreter, and the fix is a compatible shell."
 title: Bashing Alpine
 date: 2020-06-07
 categories:

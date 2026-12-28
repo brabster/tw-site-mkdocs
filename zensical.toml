@@ -1,6 +1,6 @@
 [project]
 site_name = "Tempered Works Ltd."
-site_description = "Software and Data Consulting Services"
+site_description = "Tempered Works shares practical experience in software development, data engineering, security and the tools used to build and maintain systems."
 site_url = "https://tempered.works/"
 site_author = "brabster"
 copyright = """
@@ -11,6 +11,7 @@ extra_css = ["stylesheets/extra.css"]
 watch = ["snippets"]
 
 [project.theme]
+custom_dir = "overrides"
 language = "en"
 favicon = "favicon.ico"
 logo = "favicons/favicon-32x32.webp"

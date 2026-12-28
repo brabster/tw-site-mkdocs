@@ -3,7 +3,7 @@ title: Performance with Spring Boot and Gatling (Part 1)
 date: 2019-01-07
 categories:
     - performance
-description: Exploring a surprising performance problem in a simple Spring Boot app with the Gatling load testing framework.
+description: "Recreate a slow Spring Boot app with Gatling, narrow down likely causes and use load-test reports to expose the performance problem."
 ---
 
 Just after the rest of the team had left for their Christmas holidays, my colleague and I discovered a weird performance problem with a Spring Boot application we'd just started writing.

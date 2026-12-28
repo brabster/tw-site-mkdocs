@@ -1,4 +1,5 @@
 ---
+description: "Build named ROW values in Athena and Trino without repetitive CAST declarations by using row subqueries inside ARRAY_AGG."
 title: Avoiding CAST ROW in AWS Athena SQL
 date: 2024-11-18
 categories:

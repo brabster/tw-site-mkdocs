@@ -1,4 +1,5 @@
 ---
+description: "See how consumer-driven SQL contracts let data consumers test the queries and expectations they rely on before dbt changes reach production."
 title: Consumer-Driven Contracts for SQL Data Products
 date: 2023-05-27
 categories:

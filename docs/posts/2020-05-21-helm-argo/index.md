@@ -1,4 +1,5 @@
 ---
+description: "Helm and Argo both use mustache-style templates. See how a Helm post-renderer preserves Argo expressions while still templating charts."
 title: Helm Charts for Argo Workflows
 date: 2020-05-23
 categories:

@@ -1,4 +1,5 @@
 ---
+description: "Set up CDC from Aurora PostgreSQL to S3 with AWS DMS, using Northwind data and explaining the configuration choices and common setup snags."
 title: Change data capture with AWS DMS
 date: 2024-05-21
 categories:
