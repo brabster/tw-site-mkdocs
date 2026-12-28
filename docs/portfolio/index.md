@@ -1,3 +1,7 @@
+---
+description: "Explore Paul Brabban's consulting portfolio, including data engineering and search projects, talks, publications and his CV."
+---
+
 # Portfolio
 
 <div class="grid cards" markdown>

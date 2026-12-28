@@ -1,3 +1,7 @@
+---
+description: "Explore Paul Brabban's experience in software development, data engineering and machine learning, with a focus on data-intensive problems."
+---
+
 # Home
 
 <div class="grid cards" markdown>
