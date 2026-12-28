@@ -34,9 +34,13 @@ the `external-links` workflow artifact. Link failures do not fail the workflow
 or block deployment. Build and checker errors are reported as workflow failures;
 the checker is stopped after 15 minutes, so its report may be incomplete.
 The workflow can also be started manually from the Actions tab.
+It also runs weekly on the default branch to detect newly released dependency
+or Python incompatibilities.
 
 CI runs the unit tests and build with the latest stable Python 3 available to
-`setup-python`. Dependabot proposes GitHub Actions updates weekly, including
+`setup-python`. CI, Netlify builds and the development setup upgrade Python
+requirements and their dependencies and record the resolved versions in their
+logs. Dependabot proposes GitHub Actions updates weekly, including
 major releases. Its auto-merge workflow only handles Dependabot's
 `dependabot/github_actions/` branches and does not execute pull request code.
 It requires a branch protection rule that requires the `external-links`
@@ -46,6 +50,8 @@ settings. Configure the `external-links` check as required on the default
 branch and ensure Actions has permission to write contents and pull requests.
 GitHub then waits for required checks and reviews before merging. Rulesets
 alone are not recognised by this workflow's branch-protection guard.
+These mechanisms depend on successful builds, scheduled runs and repository
+settings; they cannot guarantee updates are instantaneous or always succeed.
 
 The scan covers `href` on anchors, image-map areas and link elements, plus
 `src` on images, scripts, iframes, audio, video, source, track and embed
