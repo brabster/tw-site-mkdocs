@@ -1,5 +1,10 @@
 {% extends "base.html" %}
 
+{% block styles %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  {{ super() }}
+{% endblock %}
+
 {# Generated listings without their own descriptions can use search-engine snippets. #}
 {% block site_meta %}
   {% set metadata = super() %}
