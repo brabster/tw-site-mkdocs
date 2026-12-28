@@ -1,5 +1,7 @@
 ---
-title: GitHub Codespaces, one year later
+title: "GitHub Codespaces Pricing & Real-World Costs: One Year Later"
+slug: github-codespaces-one-year-later
+description: "Is GitHub Codespaces free or worth paying for? Real-world monthly costs (personal free tier vs. ~$18/month startup bill), pros, and gotchas after a year."
 date: 2025-06-07
 categories:
     - security
@@ -9,6 +11,12 @@ categories:
 ![A screenshot of the GitHub web UI option to create a new Codespace on main](./assets/codespaces_hero.webp)
 
 Back in early 2024 I tried GitHub Codespaces, and quickly ditched my local dev setup entirely. This post shares my experience going cloud-native for development: benefits for onboarding, agility, and security, alongside the real-world snags like network dependency and unexpected billing quirks.
+
+!!! info "TL;DR: Real-world costs & verdict"
+
+    - The personal free tier covered my writing and side projects.
+    - Organisations did not get a free tier; the startup I worked for paid around $18 in its heaviest month.
+    - Isolated, consistent `devcontainer.json` environments worked well for me, but Codespaces needs a reliable network and billing or payment problems can interrupt access.
 
 <!-- more -->
 
