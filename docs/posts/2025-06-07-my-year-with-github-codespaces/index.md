@@ -1,14 +1,22 @@
 ---
-title: GitHub Codespaces, one year later
+title: "GitHub Codespaces Pricing & Real-World Costs: One Year Later"
+slug: github-codespaces-one-year-later
+description: "Is GitHub Codespaces free or worth paying for? Real-world monthly costs (personal free tier vs. ~$18/month startup bill), pros, and gotchas after a year."
 date: 2025-06-07
 categories:
     - security
     - operations
 ---
 
-![A screenshot of the GitHub web UI option to create a new Codespace on main](./assets/codespaces_hero.webp)
+![A screenshot of the GitHub web UI option to create a new Codespace on main](./assets/codespaces_hero.webp){ width=304 height=155 }
 
 Back in early 2024 I tried GitHub Codespaces, and quickly ditched my local dev setup entirely. This post shares my experience going cloud-native for development: benefits for onboarding, agility, and security, alongside the real-world snags like network dependency and unexpected billing quirks.
+
+!!! info "TL;DR: Real-world costs & verdict"
+
+    - The personal free tier covered my writing and side projects.
+    - Organisations did not get a free tier; the startup I worked for paid around $18 in its heaviest month.
+    - Isolated, consistent `devcontainer.json` environments worked well for me, but Codespaces needs a reliable network and billing or payment problems can interrupt access.
 
 <!-- more -->
 
@@ -39,14 +47,14 @@ I automate dependency updates as part of my `devcontainer` initialization. I upd
 Before Codespaces, I felt that my local environment had a nasty concentrating effect on supply chain risk - all supply chains, for everything I'd worked on, brought together in once place.
 
 <figure markdown="span">
-![A diagram showing the risks of local development environments, with arrows pointing from various sources of supply chain risk towards a central laptop, illustrating how vulnerabilities can concentrate on a single machine](./assets/local_insecurity.svg)
+![A diagram showing the risks of local development environments, with arrows pointing from various sources of supply chain risk towards a central laptop, illustrating how vulnerabilities can concentrate on a single machine](./assets/local_insecurity.svg){ width=558 height=719 loading=lazy }
 <figcaption>Local development environments concentrate supply chain risk</figcaption>
 </figure>
 
 Now, with Codespaces, I feel that my local environment is well-isolated from each Codespace I use, exposed only to the user interface and interactions. Each Codespace is exposed to the minimal risk necessary for that specific piece of software.
 
 <figure markdown="span">
-![A diagram showing how GitHub Codespaces isolates supply chain risks, with separate arrows pointing to individual cloud-based environments rather than a single local machine](./assets/codespaces_security.svg)
+![A diagram showing how GitHub Codespaces isolates supply chain risks, with separate arrows pointing to individual cloud-based environments rather than a single local machine](./assets/codespaces_security.svg){ width=888 height=841 loading=lazy }
 <figcaption>Codespaces isolates supply chain risk to individual environments</figcaption>
 </figure>
 
@@ -111,7 +119,7 @@ I did exceed these limits sometimes. You can get instances with more CPU cores a
 The 2-core instance bills at $0.18/hr (so the per-core price is currently $0.07/hr). Maybe a dollar a day for fairly heavy use, which aligns with the billing information I have available. GitHub changed their billing system in April 2025, and I've been unable to get any info from before that. What I do have is the bill for the startup I worked for, which came in at around $18 (orgs do not get the free tiers) for the heaviest month.
 
 <figure markdown="span">
- ![Billing information from GitHub showing codespaces core usage at 93.91 hours and a gross bill of $16.90, with storage at 16.79 GB-hr billing at $1.18](./assets/codespaces_usage_example.webp)
+ ![Billing information from GitHub showing codespaces core usage at 93.91 hours and a gross bill of $16.90, with storage at 16.79 GB-hr billing at $1.18](./assets/codespaces_usage_example.webp){ width=881 height=141 loading=lazy }
  <figcaption>GitHub codespaces billing</figcaption>
 </figure>
 

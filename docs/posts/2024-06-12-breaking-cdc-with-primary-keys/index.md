@@ -1,4 +1,5 @@
 ---
+description: "Changing primary keys can make AWS DMS CDC records impossible to interpret. See the failure, its impact and a before-image workaround."
 title: Breaking change data capture with primary keys
 date: 2024-06-12
 categories:

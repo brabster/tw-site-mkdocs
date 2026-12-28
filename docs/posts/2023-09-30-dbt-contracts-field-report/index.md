@@ -1,4 +1,5 @@
 ---
+description: "A field report on using SQL data contracts to protect dashboards, catching schema changes and subtler data issues before they break reports."
 title: 'Field Report: Visualisation Contracts'
 date: 2023-10-25
 categories:

@@ -1,4 +1,5 @@
 ---
+description: "Generate portable, readable identifiers by hashing values with MD5 and encoding them as hexadecimal, while weighing collisions and trade-offs."
 title: Generating portable and user-friendly identifiers
 date: 2025-03-08
 categories:

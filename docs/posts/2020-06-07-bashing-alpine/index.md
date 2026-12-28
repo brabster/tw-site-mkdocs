@@ -1,17 +1,23 @@
 ---
-title: Bashing Alpine
+description: "Why a Bash script reports 'not found' on Alpine Linux, even when it exists, and how switching to #!/bin/sh fixes scripts without Bash-specific syntax."
+title: "Bash on Alpine Linux: fixing 'not found' errors"
+slug: bashing-alpine
 date: 2020-06-07
 categories:
   - automation
 ---
 
 <figure markdown="span">
-  ![A bear, lying on its side facepalming](./bradley-howington-P6rYiIgGT6k-unsplash.webp)
+  ![A bear, lying on its side facepalming](./bradley-howington-P6rYiIgGT6k-unsplash.webp){ width=1024 height=603 }
   <figcaption>Photo by https://unsplash.com/@bradleyhowington</figcaption>
 </figure>
 
 
 For those times when a script is both missing and exactly where it should be.
+
+!!! tip "TL;DR"
+
+    Alpine's Docker image doesn't include Bash, so a script using `#!/bin/bash` can report "not found" even when the file exists. Use `#!/bin/sh` instead, avoiding Bash-specific syntax.
 
 So this annoying and trivial little problem catches me out every so often. I am always misled by the error message! You'll see what I mean shortly. For context, it usually happens when I'm working in Docker containers on a build.
 

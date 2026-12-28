@@ -1,4 +1,5 @@
 ---
+description: "A walkthrough of an automated Xubuntu laptop build, with practical choices on Ansible, testing, security and keeping reinstalls reliable."
 title: Living with an Automated Laptop Build
 date: 2024-03-02
 categories:

@@ -1,4 +1,4 @@
 [build]
-    command = "zensical build --strict && python3 .dev_scripts/postprocess_rss.py"
+    command = "python3 -m pip install --upgrade --upgrade-strategy eager -r requirements.txt && python3 -m pip freeze && zensical build --strict && python3 .dev_scripts/postprocess_rss.py"
     publish = "site"
     environment = { PYTHON_VERSION = "3" }

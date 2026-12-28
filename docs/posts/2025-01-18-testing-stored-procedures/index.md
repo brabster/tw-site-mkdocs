@@ -1,11 +1,12 @@
 ---
+description: "A BigQuery example shows how to test stored procedures with input cases, output variables and explicit failures, then considers state changes."
 title: Testing stored procedures
 date: 2025-01-18
 categories:
   - insights
 ---
 
-![hero image](./assets/hero.webp)
+![hero image](./assets/hero.webp){ width=603 height=152 }
 
 
 ## Update August 2025
@@ -92,7 +93,7 @@ SELECT result; -- select the out variable
 ```
 
 <figure markdown="span">
- ![Calling the stored procedure. The results panel shows that it was successful.](./assets/sp_bq_call.webp)
+ ![Calling the stored procedure. The results panel shows that it was successful.](./assets/sp_bq_call.webp){ width=1024 height=290 loading=lazy }
  <figcaption>Calling the stored procedure. The results panel shows that it was successful.</figcaption>
 </figure>
 
@@ -138,7 +139,7 @@ END
 Running in the console:
 
 <figure markdown="span">
- ![Testing the stored procedure, with the forced failure showing "test failed on input <NULL>".](./assets/sp_bq_fail.webp)
+ ![Testing the stored procedure, with the forced failure showing "test failed on input <NULL>".](./assets/sp_bq_fail.webp){ width=1024 height=258 loading=lazy }
  <figcaption>Calling the stored procedure. The results panel shows that it was successful.</figcaption>
 </figure>
 

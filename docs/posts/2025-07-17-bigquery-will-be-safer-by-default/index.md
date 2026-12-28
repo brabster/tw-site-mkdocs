@@ -1,4 +1,5 @@
 ---
+description: "Google's September 2025 BigQuery quota changes cap default on-demand usage for new projects and set limits for eligible existing projects."
 title: BigQuery, safer by default from September 2025
 date: 2025-07-17
 categories:

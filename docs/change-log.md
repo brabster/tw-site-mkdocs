@@ -1,3 +1,7 @@
+---
+description: "Review substantial updates to blog posts and reading guides, with links to the changes and the pages affected over time."
+---
+
 # Change log
 
 Substantive updates to existing content and reading guides are recorded here. This log starts in December 2026; it is not a complete history of earlier changes.

@@ -3,7 +3,7 @@ title: Scala Types in Scio Pipelines
 date: 2018-07-29
 categories:
   - insights
-description: For very little effort, Scala's Type Aliases can help you keep track of what means what in your Scio Beam pipelines.
+description: "Use Scala type aliases to make tuple-heavy Scio pipelines easier to read, understand and debug when processing Apache Beam data."
 ---
 
 Data pipelines in [Apache Beam](https://beam.apache.org/) have a distinctly functional flavour, whichever language you use. That's because they can be distributed over a cluster of machines, so careful management of state and side-effects is important.

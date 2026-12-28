@@ -1,4 +1,5 @@
 ---
+description: "Data practitioners can reduce Python supply-chain risk with isolated workspaces, lean dependencies, automatic updates and vulnerability scans."
 title: How I do Python data supply chain security
 date: 2024-05-01
 categories:
@@ -86,6 +87,8 @@ I haven't used conda. One of the reasons for that is the complexity around comme
 ## Assessing dependency risk
 
 Any software you bring onto your computer has the potential to hurt you. In the case of Python, just installing a package can let bad actors loose on your computer. My working assumption is that any software running on the computer I'm using can do anything I can do, including accessing any passwords, access tokens, and session tokens I have. Maybe even my password manager if it's unlocked.
+
+I explored how well popular installation guides explain these risks in [Irresponsible Expertise - Python Packages](../2024-03-23-irresponsible-expertise-install-python-package/index.md).
 
 I don't trust what I see on the internet. Anyone can make up an identity, publish anything they want and say anything they want. Identities can and have been stolen and used to inject malware into previously safe software. Maintainers can be bought out or get burnt out. I don't think there's anything I can do here that completely mitigates the risks, but I can reduce it. I'll take this opportunity to plug [a responsible, in-depth treatment of package handling over at python.land](https://python.land/virtual-environments/installing-packages-with-pip).
 

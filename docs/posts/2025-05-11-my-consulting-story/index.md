@@ -1,4 +1,5 @@
 ---
+description: "Seven years after going independent, I share the doubts, first client, money lessons and career choices that shaped my path into consultancy."
 title: My path to consultancy
 date: 2025-05-11
 categories:

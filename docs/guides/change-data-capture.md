@@ -1,3 +1,7 @@
+---
+description: "Follow an AWS DMS change data capture series, from setup and transactions to reconstructing current and historical data."
+---
+
 # Making sense of change data capture
 
 Change data capture (CDC) records changes in a database so they can be used elsewhere. In this series, I explore what it takes to turn those changes into useful answers, using AWS DMS, S3 and Athena.

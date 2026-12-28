@@ -1,4 +1,5 @@
 ---
+description: "A BigQuery query mistake could cost hundreds of pounds. Learn how partition pruning, incremental models and guardrails reduce the risk."
 title: $1,370 Gone in Sixty Seconds
 date: 2024-02-08
 categories:

@@ -1,4 +1,5 @@
 ---
+description: "Explore how to query current and historical states from CDC, and why window functions in views can thwart time travel and date-based analysis."
 title: Latest and historical state from change data capture
 date: 2024-06-28
 categories:

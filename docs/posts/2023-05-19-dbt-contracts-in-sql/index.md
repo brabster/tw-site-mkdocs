@@ -1,4 +1,5 @@
 ---
+description: "See how consumer-driven SQL contracts let data consumers test the queries and expectations they rely on before dbt changes reach production."
 title: Consumer-Driven Contracts for SQL Data Products
 date: 2023-05-27
 categories:
@@ -216,6 +217,8 @@ I'm in two minds about using `ref`. Consumers can't directly use your `ref`s. By
 
 A more flexible and powerful approach would have a separate repo for your contract tests.
 It's more to setup and manage, but gives access to the full capabilities and ease of use of dbt for contracts. Your consumers can define their queries as models and then make fine-grained assertions for them. You can deploy their models into a separate, suitably permissioned schema or database where they can be inspected for additional diagnostic capabilities.
+
+I later tried these ideas with a team protecting dashboards, as described in my [visualisation contracts field report](../2023-09-30-dbt-contracts-field-report/index.md).
 
 > edited 2023-06-14 for clarity and added commentary on use of `ref`
 

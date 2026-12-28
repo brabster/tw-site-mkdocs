@@ -1,4 +1,5 @@
 ---
+description: "Make your Wi-Fi guest network the default to limit device-to-device risk, and reserve a separate network for devices that need local access."
 title: Rethinking the guest network to improve my home network security
 date: 2025-03-23
 categories:
@@ -6,7 +7,7 @@ categories:
   - operations
 ---
 
-![Network diagram showing the internet connected to a router, linked to four devices: tablet, mobile phone, laptop, and IoT device.](./assets/schematic_guest_network.webp)
+![Network diagram showing the internet connected to a router, linked to four devices: tablet, mobile phone, laptop, and IoT device.](./assets/schematic_guest_network.webp){ width=635 height=308 }
 
 I believe that making my guest network my default network reduces the potential harm a compromised app or device can cause. What was my "trusted" network is now my "untrusted" network, with only a few low-risk devices that **really** need local network connectivity connected to it, isolated from other devices that matter like my phone and work laptop.
 
@@ -25,14 +26,14 @@ Modern routers generally support a "guest" network, alongside the "trusted" netw
 That article also walks through typical guest network setup if you currently don't have one - it should be a simple thing to set up. I visualise the guest network as devices that are connected to the internet via my router but are not aware of one another. They can call out to the internet but can't see one another.
 
 <figure markdown="span">
- ![Network diagram showing the internet connected to a router, linked to four devices: tablet, mobile phone, laptop, and IoT device.](./assets/schematic_guest_network.webp)
+ ![Network diagram showing the internet connected to a router, linked to four devices: tablet, mobile phone, laptop, and IoT device.](./assets/schematic_guest_network.webp){ width=635 height=308 loading=lazy }
  <figcaption>The devices on the guest network can call out to the internet, but cannot see one another.</figcaption>
 </figure>
 
 The trusted network looks quite different. These devices can also call out to the internet, but can also see and try to interact with other devices that are on the same network. That means that a compromised device on this network has an easier time spreading than on the guest network.
 
 <figure markdown="span">
- ![Network diagram showing the internet connected to a router, linked to a network that contains four devices.](./assets/schematic_trusted_network.webp)
+ ![Network diagram showing the internet connected to a router, linked to a network that contains four devices.](./assets/schematic_trusted_network.webp){ width=840 height=346 loading=lazy }
  <figcaption>The devices on the trusted network can call out to the internet, but can also see one another.</figcaption>
 </figure>
 
@@ -92,7 +93,7 @@ I don't do anything cool or impressive on my home network these days. Back in th
 To wrap, here's a diagram of how I currently visualise my home network, referring back to my earlier discussion.
 
 <figure markdown="span">
- ![Diagram of a home network setup, showing devices connected to a WiFi router and an untrusted network with various smart devices.](./assets/home_setup.webp)
+ ![Diagram of a home network setup, showing devices connected to a WiFi router and an untrusted network with various smart devices.](./assets/home_setup.webp){ width=701 height=667 loading=lazy }
  <figcaption>My ISP's router and my WiFi router chain out to the internet, with a small high-risk network with just the low-risk devices that need to be there, alongside the guest network visualised as independent devices connecting to the internet.</figcaption>
 </figure>
 

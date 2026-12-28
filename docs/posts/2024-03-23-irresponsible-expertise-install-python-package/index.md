@@ -1,4 +1,5 @@
 ---
+description: "A search-results experiment asks whether popular guides to installing Python packages warn beginners about malicious software and safer habits."
 title: Irresponsible Expertise - Python Packages
 date: 2024-03-23
 categories:

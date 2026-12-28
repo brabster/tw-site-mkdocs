@@ -1,4 +1,5 @@
 ---
+description: "Use SQL window functions to identify each row's final state within a transaction, making AWS DMS CDC data safer to query and analyse."
 title: Disambiguating transactions in change data capture
 date: 2024-06-04
 categories:
