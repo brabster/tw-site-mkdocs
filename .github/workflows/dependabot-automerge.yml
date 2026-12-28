@@ -1,0 +1,42 @@
+name: Dependabot auto-merge
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  auto-merge:
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.head_ref, 'dependabot/github_actions/')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require CI protection and enable auto-merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          BASE_REF: ${{ github.base_ref }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          owner="${REPOSITORY%%/*}"
+          repo="${REPOSITORY#*/}"
+          protected=$(gh api graphql -f query='
+            query($owner: String!, $repo: String!, $ref: String!) {
+              repository(owner: $owner, name: $repo) {
+                ref(qualifiedName: $ref) {
+                  branchProtectionRule { requiresStatusChecks requiredStatusCheckContexts }
+                }
+              }
+            }' -f owner="$owner" -f repo="$repo" -f ref="refs/heads/$BASE_REF" \
+            --jq '.data.repository.ref.branchProtectionRule | .requiresStatusChecks == true and (.requiredStatusCheckContexts | index("external-links") != null)')
+          if [ "$protected" != "true" ]; then
+            echo "Configure branch protection to require the external-links check before enabling auto-merge."
+            exit 1
+          fi
+          gh pr merge --auto --merge "$PR_URL" --match-head-commit "$HEAD_SHA"

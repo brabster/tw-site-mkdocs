@@ -1,0 +1,49 @@
+name: External links
+
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  external-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.x"
+          check-latest: true
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Install site requirements
+        run: |
+          python -m pip install --upgrade --upgrade-strategy eager -r requirements.txt
+          python -m pip freeze
+      - name: Build site
+        run: zensical build --strict
+      - name: Check external links
+        id: check
+        shell: bash
+        run: |
+          status=0
+          timeout 15m python -u .dev_scripts/check_external_links.py > "$RUNNER_TEMP/external-links.txt" 2>&1 || status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          python .dev_scripts/check_external_links.py --summary-report "$RUNNER_TEMP/external-links.txt" --check-status "$status" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload full report
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: external-links
+          path: ${{ runner.temp }}/external-links.txt
+      - name: Report checker errors
+        if: steps.check.outputs.status != '0' && steps.check.outputs.status != '1' && steps.check.outputs.status != '124'
+        run: |
+          echo "Link checker could not complete (exit ${{ steps.check.outputs.status }}). See the summary and artifact."
+          exit 1
