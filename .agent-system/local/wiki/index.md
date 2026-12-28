@@ -50,43 +50,44 @@ Google Search Console data for a verified site can suggest searches and pages
 readers find, but omits unindexed or low-traffic content and cannot replace
 source review. Check access and privacy before sharing search data externally.
 
-### Starting points for author review
+### Editorial review history
 
 The [earlier inventory](https://github.com/brabster/tw-site-mkdocs/pull/82#issuecomment-8012980693)
 reported reading 48 published posts. On 28 December 2026 its 48 filenames
 matched the current `docs/posts/*/index.md` inventory; the two excluded files
 were the Gradle draft and the `TBC` dbt field-report draft. This check verifies
 the file list, not the completeness of that earlier reading or every semantic
-relationship. The suggestions below are targeted source checks, not a new
-full-corpus review. Refresh the inventory when content changes.
+relationship. The suggestions below were targeted source checks, not a new
+full-corpus review. Refresh the inventory when content changes. The CDC guide,
+forward links, primary-key introduction and security, Codespaces and cloud-cost
+connections described below were subsequently added.
 
 1. **CDC journey and forward links.** The
    [DMS setup](../../../docs/posts/2024-05-21-cdc-with-aws-dms/index.md)
-   promises transaction examples (lines 199-201), followed by
+   promises transaction examples (lines 201-203), followed by
    [exploring transactions](../../../docs/posts/2024-05-28-exploring-transactions-in-cdc/index.md)
    and [disambiguation](../../../docs/posts/2024-06-04-disambiguating-transactions-in-change-data-capture/index.md).
    [Latest and historical state](../../../docs/posts/2024-06-30-cdc-latest-and-historical/index.md)
    raises the historical-query problem (lines 186-188), addressed in
    [time travelling](../../../docs/posts/2024-08-15-time-travel-change-data-capture/index.md)
-   (lines 284-290). PR #83 proposes a guide and forward links; review those
-   changes rather than assuming they are already published. Offer
+   (lines 284-290). The [CDC guide](../../../docs/guides/change-data-capture.md)
+   provides the reading order and forward links connect the posts. It offers
    [primary-key changes](../../../docs/posts/2024-06-12-breaking-cdc-with-primary-keys/index.md)
-   as a detour. Its introduction says no solution was found (line 10), while
-   the later update describes before-image columns (lines 190-225); consider
-   clarifying that introduction without overstating what the approach solves.
+   as a detour. Its introduction now acknowledges the before-image columns
+   discussed later, without claiming they solve every use case.
 2. **Security follow-up.** The
    [2024 pip assessment](../../../docs/posts/2024-05-18-handling-cve-2018-20225/index.md)
    says the author does not use a private index or `--extra-index-url`
-   (lines 61-65). Link forward to the
+   (lines 61-65). The
    [2025 demonstration](../../../docs/posts/2025-12-06-how-to-get-pwned-with---extra-index-url/index.md)
-   (lines 14-16), preserving that original context rather than presenting it as
-   a contradiction. PR #83 includes a proposed update.
+   (lines 14-16) discusses the risk in another setup. A forward update connects
+   them without presenting the original assessment as a contradiction.
 3. **Development environments.** The
    [Codespaces introduction](../../../docs/posts/2024-04-23-codespaces/index.md)
    ends with early impressions (lines 119-121); the
    [one-year review](../../../docs/posts/2025-06-07-my-year-with-github-codespaces/index.md)
-   already links back and adds practical drawbacks (lines 11-17). Consider the
-   forward update proposed in PR #83. Separately, the
+   already links back and adds practical drawbacks (lines 11-17). A forward
+   update now connects them. Separately, the
    [laptop-build introduction](../../../docs/posts/2024-02-27-automated-laptop-build-intro/index.md)
    could point forward to its [conclusion](../../../docs/posts/2024-03-01-automated-laptop-build-conclusion/index.md)
    (lines 11-12). A broader page could compare local and cloud environments
@@ -95,9 +96,9 @@ full-corpus review. Refresh the inventory when content changes.
    [BigQuery cost story](../../../docs/posts/2024-02-08-pypi-downloads-danger/index.md),
    [quotas follow-up](../../../docs/posts/2024-02-16-bigquery-quotas/index.md)
    and [2025 defaults](../../../docs/posts/2025-07-17-bigquery-will-be-safer-by-default/index.md)
-   already link to one another. A cost-control journey could add the distinct
+   already link to one another. A cost-control journey now includes the distinct
    [AWS billing investigation](../../../docs/posts/2025-02-09-using-aws-billing-to-track-down-lost-resources/index.md)
-   (lines 14-23), which also refers to the CDC setup. Check current provider
+   (lines 14-23), which also links to the CDC setup. Check current provider
    guidance before repeating dated prices or defaults. That investigation
    promises a separate post about CDC costs (line 16), a possible content gap
    to check against newer sources before commissioning it.
