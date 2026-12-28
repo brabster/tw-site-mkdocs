@@ -64,6 +64,11 @@ class ExternalLinksTests(unittest.TestCase):
             with self.subTest(expected=expected), patch("check_external_links.urlopen", side_effect=error):
                 self.assertEqual(check_url("https://x.test", 1), expected)
 
+    def test_check_url_accepts_success(self):
+        with patch("check_external_links.urlopen") as opener:
+            self.assertIsNone(check_url("https://x.test", 2))
+        self.assertEqual(opener.call_args.kwargs["timeout"], 2)
+
     def test_report_lists_failures_and_all_affected_pages(self):
         output = io.StringIO()
         with patch("check_external_links.check_url", return_value="HTTP 404") as check:

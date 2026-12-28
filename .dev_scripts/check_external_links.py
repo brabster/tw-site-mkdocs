@@ -73,7 +73,9 @@ def check_url(url, timeout):
             return None
     except HTTPError as error:
         restriction = " (possibly an automated-client restriction)" if error.code in (401, 403, 405, 429) else ""
-        return f"HTTP {error.code}{restriction}"
+        result = f"HTTP {error.code}{restriction}"
+        error.close()
+        return result
     except (TimeoutError, socket.timeout):
         return "timeout"
     except URLError as error:
