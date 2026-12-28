@@ -1,8 +1,24 @@
 {% extends "base.html" %}
 
 {% block styles %}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  {% if config.theme.font != false %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% endif %}
   {{ super() }}
+{% endblock %}
+
+{% block fonts %}
+  {% if config.theme.font != false %}
+    {% set text = config.theme.font.text | d("Roboto", true) %}
+    {% set code = config.theme.font.code | d("Roboto Mono", true) %}
+    {% set font_url = "https://fonts.googleapis.com/css?family=" ~
+      (text | replace(' ', '+')) ~ ":300,300i,400,400i,500,500i,700,700i%7C" ~
+      (code | replace(' ', '+')) ~ ":400,400i,700,700i&display=fallback" %}
+    <link rel="stylesheet" href="{{ font_url | e }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ font_url | e }}"></noscript>
+    <style>:root{--md-text-font:"{{ text }}";--md-code-font:"{{ code }}"}</style>
+  {% endif %}
 {% endblock %}
 
 {# Generated listings without their own descriptions can use search-engine snippets. #}
