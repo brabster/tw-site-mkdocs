@@ -68,7 +68,7 @@ class StylesheetLoadingTests(unittest.TestCase):
                                    if link.get("rel") == "preconnect" and link.get("href") == host]
                     self.assertEqual(len(preconnects), 1, host)
                     self.assertLess(preconnects[0][0], index)
-                    if host.endswith("gstatic.com"):
+                    if host == "https://fonts.gstatic.com":
                         self.assertIn("crossorigin", preconnects[0][1])
                 self.assertTrue(any(link.get("rel") == "canonical" and link.get("href") == canonical
                                     for link, _ in links))
