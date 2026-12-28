@@ -47,7 +47,7 @@ class PageParser(HTMLParser):
                 self.links.append(("link", attrs["href"]))
             if tag in {"img", "iframe", "video", "audio", "source"} and attrs.get("src"):
                 self.links.append(("resource", attrs["src"]))
-        if in_meta and tag == "a" and attrs.get("href"):
+        if in_meta and not in_article and tag == "a" and attrs.get("href"):
             self.categories.append(attrs["href"])
         if tag not in VOID_TAGS:
             marker = "article" if tag == "article" else "meta" if "md-post__meta" in classes else ""
