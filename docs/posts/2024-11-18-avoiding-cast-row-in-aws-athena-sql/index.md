@@ -1,6 +1,7 @@
 ---
-description: "Build named ROW values in Athena and Trino without repetitive CAST declarations by using row subqueries inside ARRAY_AGG."
-title: Avoiding CAST ROW in AWS Athena SQL
+description: "Avoid brittle, repetitive CAST(ROW(...) AS ROW(...)) declarations in AWS Athena SQL by using row subqueries for cleaner, easier-to-maintain aggregations."
+title: "AWS Athena SQL: Replace CAST ROW with subqueries"
+slug: avoiding-cast-row-in-aws-athena-sql
 date: 2024-11-18
 categories:
     - insights
@@ -9,6 +10,9 @@ categories:
 ![The Trino issue that makes row aggregations so much easier to work with](./assets/row_subqueries.webp)
 
 There is more than one way to build a `ROW` in AWS Athena and the underlying Trino engine. It turns out I was doing it the verbose, brittle and really annoying way. Row subqueries are so much better!
+
+!!! tip "TL;DR: Cleaner ROW syntax in Athena"
+    Use a row subquery inside `ARRAY_AGG` to collect named properties without repeating column names and types in a `CAST(ROW(...) AS ROW(...))` declaration.
 
 --8<-- "ee.md"
 
