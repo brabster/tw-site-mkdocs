@@ -35,6 +35,18 @@ or block deployment. Build and checker errors are reported as workflow failures;
 the checker is stopped after 15 minutes, so its report may be incomplete.
 The workflow can also be started manually from the Actions tab.
 
+CI runs the unit tests and build with the latest stable Python 3 available to
+`setup-python`. Dependabot proposes GitHub Actions updates weekly, including
+major releases. Its auto-merge workflow only handles Dependabot's
+`dependabot/github_actions/` branches and does not execute pull request code.
+It requires a branch protection rule that requires the `external-links`
+status check; without that rule it fails closed. Enable repository auto-merge
+and allow GitHub Actions to create and approve pull requests in repository
+settings. Configure the `external-links` check as required on the default
+branch and ensure Actions has permission to write contents and pull requests.
+GitHub then waits for required checks and reviews before merging. Rulesets
+alone are not recognised by this workflow's branch-protection guard.
+
 The scan covers `href` on anchors, image-map areas and link elements, plus
 `src` on images, scripts, iframes, audio, video, source, track and embed
 elements, and video posters. It includes navigation and shared theme markup,
