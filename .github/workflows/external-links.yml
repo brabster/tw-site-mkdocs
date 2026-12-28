@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5.6.0
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.x"
           check-latest: true
@@ -34,7 +34,7 @@ jobs:
           echo "status=$status" >> "$GITHUB_OUTPUT"
           python .dev_scripts/check_external_links.py --summary-report "$RUNNER_TEMP/external-links.txt" --check-status "$status" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload full report
-        uses: actions/upload-artifact@v4.6.2
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: external-links
           path: ${{ runner.temp }}/external-links.txt
