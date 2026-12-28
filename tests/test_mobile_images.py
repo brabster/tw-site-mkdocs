@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 POSTS = {
     "2025/06/07/github-codespaces-one-year-later": [
         ("codespaces_hero.webp", "304", "155", False),
-        ("local_insecurity.svg", None, None, True),
-        ("codespaces_security.svg", None, None, True),
+        ("local_insecurity.svg", "558", "719", True),
+        ("codespaces_security.svg", "888", "841", True),
         ("codespaces_usage_example.webp", "881", "141", True),
     ],
     "2025/03/23/rethinking-the-guest-network-to-improve-my-home-network-security": [

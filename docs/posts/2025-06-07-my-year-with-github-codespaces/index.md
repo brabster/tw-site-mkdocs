@@ -47,14 +47,14 @@ I automate dependency updates as part of my `devcontainer` initialization. I upd
 Before Codespaces, I felt that my local environment had a nasty concentrating effect on supply chain risk - all supply chains, for everything I'd worked on, brought together in once place.
 
 <figure markdown="span">
-![A diagram showing the risks of local development environments, with arrows pointing from various sources of supply chain risk towards a central laptop, illustrating how vulnerabilities can concentrate on a single machine](./assets/local_insecurity.svg){ loading=lazy }
+![A diagram showing the risks of local development environments, with arrows pointing from various sources of supply chain risk towards a central laptop, illustrating how vulnerabilities can concentrate on a single machine](./assets/local_insecurity.svg){ width=558 height=719 loading=lazy }
 <figcaption>Local development environments concentrate supply chain risk</figcaption>
 </figure>
 
 Now, with Codespaces, I feel that my local environment is well-isolated from each Codespace I use, exposed only to the user interface and interactions. Each Codespace is exposed to the minimal risk necessary for that specific piece of software.
 
 <figure markdown="span">
-![A diagram showing how GitHub Codespaces isolates supply chain risks, with separate arrows pointing to individual cloud-based environments rather than a single local machine](./assets/codespaces_security.svg){ loading=lazy }
+![A diagram showing how GitHub Codespaces isolates supply chain risks, with separate arrows pointing to individual cloud-based environments rather than a single local machine](./assets/codespaces_security.svg){ width=888 height=841 loading=lazy }
 <figcaption>Codespaces isolates supply chain risk to individual environments</figcaption>
 </figure>
 
