@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+import html
 from html.parser import HTMLParser
 import http.client
 from pathlib import Path
@@ -109,12 +110,39 @@ def report(site_dir, site_url, timeout):
     return 1 if failures else 0
 
 
+def format_summary(text, status):
+    summary = (
+        "# External link check\n\n"
+        "Failures need review and do not necessarily mean a link is broken. "
+        "The full report is available as a workflow artifact.\n\n"
+    )
+    if status not in (0, 1):
+        summary += f"The check did not complete (exit {status}); results may be incomplete.\n\n"
+    summary += "<pre>" + html.escape(text[:100_000]) + "</pre>\n"
+    if len(text) > 100_000:
+        summary += "\nReport truncated; download the artifact for the complete results.\n"
+    return summary
+
+
 def main():
     parser = argparse.ArgumentParser(description="Check external URLs in a built Zensical site.")
     parser.add_argument("--site-dir", type=Path, default=Path("site"))
     parser.add_argument("--config", type=Path, default=Path("zensical.toml"))
     parser.add_argument("--timeout", type=float, default=10)
+    parser.add_argument("--summary-report", type=Path, help="Format a saved report for a GitHub job summary")
+    parser.add_argument("--check-status", type=int, help="Exit status of the check being summarised")
     args = parser.parse_args()
+    if args.summary_report is not None:
+        if args.check_status is None:
+            parser.error("--summary-report requires --check-status")
+        try:
+            text = args.summary_report.read_text(encoding="utf-8", errors="replace")
+            print(format_summary(text, args.check_status), end="")
+            return 0
+        except OSError as error:
+            parser.exit(2, f"error: {error}\n")
+    if args.check_status is not None:
+        parser.error("--check-status requires --summary-report")
     if args.timeout <= 0:
         parser.error("--timeout must be positive")
     try:

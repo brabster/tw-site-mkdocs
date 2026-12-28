@@ -17,7 +17,9 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v5.6.0
         with:
-          python-version: "3.12"
+          python-version: "3.x"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
       - name: Install site requirements
         run: python -m pip install -r requirements.txt
       - name: Build site
@@ -29,21 +31,7 @@ jobs:
           status=0
           timeout 15m python -u .dev_scripts/check_external_links.py > "$RUNNER_TEMP/external-links.txt" 2>&1 || status=$?
           echo "status=$status" >> "$GITHUB_OUTPUT"
-          CHECK_STATUS="$status" python - <<'PY'
-          import html
-          import os
-          from pathlib import Path
-
-          report = (Path(os.environ["RUNNER_TEMP"]) / "external-links.txt").read_text(encoding="utf-8", errors="replace")
-          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-              summary.write("# External link check\n\n")
-              summary.write("Failures need review and do not necessarily mean a link is broken. The full report is available as a workflow artifact.\n\n")
-              if os.environ["CHECK_STATUS"] not in ("0", "1"):
-                  summary.write(f"The check did not complete (exit {os.environ['CHECK_STATUS']}); results may be incomplete.\n\n")
-              summary.write("<pre>" + html.escape(report[:100_000]) + "</pre>\n")
-              if len(report) > 100_000:
-                  summary.write("\nReport truncated; download the artifact for the complete results.\n")
-          PY
+          python .dev_scripts/check_external_links.py --summary-report "$RUNNER_TEMP/external-links.txt" --check-status "$status" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload full report
         uses: actions/upload-artifact@v4.6.2
         with:

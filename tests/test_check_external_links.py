@@ -2,6 +2,7 @@ import contextlib
 import io
 from pathlib import Path
 import socket
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -9,7 +10,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / ".dev_scripts"))
-from check_external_links import check_url, extract_links, report
+from check_external_links import check_url, extract_links, format_summary, report
 
 
 class ExternalLinksTests(unittest.TestCase):
@@ -91,6 +92,29 @@ class ExternalLinksTests(unittest.TestCase):
         with patch("check_external_links.check_url", return_value=None):
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(report(self.site, "https://example.test/", 1), 0)
+
+    def test_summary_escapes_untrusted_report(self):
+        summary = format_summary('<script>&"test"</script>', 1)
+        self.assertIn("&lt;script&gt;&amp;&quot;test&quot;&lt;/script&gt;", summary)
+        self.assertNotIn("did not complete", summary)
+
+    def test_summary_truncates_and_marks_incomplete(self):
+        summary = format_summary("x" * 100_001, 124)
+        self.assertIn("did not complete (exit 124)", summary)
+        self.assertIn("<pre>" + "x" * 100_000 + "</pre>", summary)
+        self.assertIn("Report truncated", summary)
+        self.assertNotIn("Report truncated", format_summary("x" * 100_000, 0))
+
+    def test_summary_cli_reads_saved_report(self):
+        path = self.site / "report.txt"
+        path.write_text("<bad>", encoding="utf-8")
+        script = Path(__file__).resolve().parents[1] / ".dev_scripts/check_external_links.py"
+        result = subprocess.run(
+            [sys.executable, str(script), "--summary-report", str(path), "--check-status", "2"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("&lt;bad&gt;", result.stdout)
+        self.assertIn("did not complete (exit 2)", result.stdout)
 
 
 if __name__ == "__main__":
