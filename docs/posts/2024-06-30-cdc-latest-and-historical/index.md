@@ -187,4 +187,6 @@ To use this solution, I update [my `promotions` view to select from `orders_disa
 
 Whilst it might not be a problem in the expected operation of the system, ideally I'd like to be able to inspect what the system looked like at a particular point in time before "now", as it can be useful to explain unexpected behaviour. I could also pack the logic to find the latest row into the query I run, effectively moving the window function to where the condition is. I'd rather keep the logic in a view where I can more easily inspect, document and test it if possible. I'll look at improving the approach next time.
 
+Continue with [time travelling with change data capture](../2024-08-15-time-travel-change-data-capture/index.md), where I explore a way to query past states.
+
 --8<-- "blog-feedback.md"

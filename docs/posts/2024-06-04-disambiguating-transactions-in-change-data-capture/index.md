@@ -383,6 +383,7 @@ COMMIT;
 
 You guessed it. There's a second row, because we have a separate transaction now. Next time, I'll show how we can assemble a chronology across transactions, tables and systems to solve the use case.
 
+Continue with [latest and historical state from change data capture](../2024-06-30-cdc-latest-and-historical/index.md).
 
 --8<-- "blog-feedback.md"
 
