@@ -23,6 +23,8 @@ cannot find an unlinked relationship between differently categorised posts.
    date, topics, main claims and supporting passages. Compare the records across
    the whole scope for shared problems, follow-ups, gaps and changed advice.
    Reconcile the records with the inventory so no file is silently omitted.
+   If a batch fails or a source read is truncated, retry in smaller batches or
+   report the unreviewed files; an inventory alone is not a content review.
    Search the sources for topic terms and existing links as an additional check,
    not as a filter for which posts can be related.
 3. For each candidate, identify both source passages, the proposed link
@@ -30,6 +32,9 @@ cannot find an unlinked relationship between differently categorised posts.
    inconsistencies as questions, not established contradictions. Reread the
    full relevant passages and check context and current facts before editing.
    Summaries and model output can omit nuance and cannot prove completeness.
+   Check existing links in both directions before proposing a missing one.
+   Verify date-sensitive claims against primary sources where possible; if using
+   a secondary source, verify it is accessible and disclose that limitation.
 4. Propose a short curated page only where it gives readers a useful journey:
    explain the goal, suggest an order and mark optional detours. Contextual
    links may be sufficient for a smaller thread. Keep suggestions for author
@@ -53,6 +58,23 @@ the service's terms. Retrieval or summaries do not establish full coverage.
 Google Search Console data for a verified site can suggest searches and pages
 readers find, but omits unindexed or low-traffic content and cannot replace
 source review. Check access and privacy before sharing search data externally.
+
+### Publishing and checking links
+
+- The change log is a published page, not a blog post. `zensical.toml` keeps
+  `change-log.md` out of navigation with `not_in_nav` and links to
+  `/change-log/` from the copyright footer. Preserve both properties when
+  changing site navigation; hiding a page from navigation does not make it
+  private.
+- Link to post Markdown sources using relative paths, as in
+  [the change log](../../../docs/change-log.md). Post directory dates can differ
+  from front-matter dates, which Zensical uses in post URLs. Do not construct a
+  published URL from a directory name.
+- After editing links or navigation, run the build sequence in [RSS feeds](rss.md)
+  and check the rendered pages and link targets, including the footer and a
+  nested post where relevant. Check external sources separately; report links
+  that could not be verified rather than claiming they work. A successful build
+  alone is not proof that every destination works.
 
 ### Editorial review history
 
