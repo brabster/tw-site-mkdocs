@@ -21,7 +21,7 @@ class RedirectTests(unittest.TestCase):
             (ROOT / "docs" / "_redirects").read_bytes(),
         )
 
-    def test_legacy_post_redirects_are_permanent_and_target_live_pages(self):
+    def test_redirects_are_permanent_and_target_live_pages(self):
         rules = [
             line.split()
             for line in (SITE / "_redirects").read_text(encoding="utf-8").splitlines()
@@ -32,6 +32,9 @@ class RedirectTests(unittest.TestCase):
                 "/posts/2024/06/12/breaking-change-data-capture-with-primary-keys/",
             "/posts/2020-05-23-helm-charts-for-argo-workflows":
                 "/posts/2020/05/23/helm-charts-for-argo-workflows/",
+            "/posts/2025-08-04-udafs-stored-procedures-and-more-in-dbt":
+                "/posts/2025/08/04/udafs-stored-procedures-and-more-in-dbt/",
+            "/contact": "/company/",
         }
         for source, target in targets.items():
             for suffix in ("", "/"):
