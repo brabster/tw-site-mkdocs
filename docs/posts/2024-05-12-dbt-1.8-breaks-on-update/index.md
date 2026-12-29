@@ -1,6 +1,7 @@
 ---
-description: "A dbt 1.8 upgrade can fail with a missing dbt.adapters.factory module. Here is the clean reinstall that fixed it and what changed for adapters."
-title: dbt 1.8 breaks on update
+description: "Seeing No module named 'dbt.adapters.factory' after upgrading dbt-bigquery to 1.8.0? Run pip install --force-reinstall dbt-adapters or rebuild your venv."
+title: "dbt 1.8 fix: No module named 'dbt.adapters.factory'"
+slug: dbt-18-breaks-on-update
 date: 2024-05-12
 categories:
     - insights
@@ -9,7 +10,11 @@ categories:
 
 ![Error traceback ending with No module named dbt.adapters.factory](./assets/dbt_1_8_break.webp)
 
-On updating dbt-bigquery to latest 1.8.0: **No module named 'dbt.adapters.factory'**. TL;DR - **`pip install --force-reinstall dbt-adapters` following the broken upgrade** should resolve the problem. Delete the venv and reinstall from scratch if not. See [my comment in dbt core issue 10135](https://github.com/dbt-labs/dbt-core/issues/10135#issuecomment-2118230255) for an explanation of the cause and why this solution works.
+On updating dbt-bigquery to latest 1.8.0: **No module named 'dbt.adapters.factory'**.
+
+!!! tip "TL;DR: The fix"
+
+    If upgrading dbt-bigquery to 1.8.0 gives you `ModuleNotFoundError: No module named 'dbt.adapters.factory'`, **run `pip install --force-reinstall dbt-adapters` following the broken upgrade**. That should resolve the problem. Delete the venv and reinstall from scratch if not. See [my comment in dbt core issue 10135](https://github.com/dbt-labs/dbt-core/issues/10135#issuecomment-2118230255) for an explanation of the cause and why this solution works.
 
 --8<-- "ee.md"
 
