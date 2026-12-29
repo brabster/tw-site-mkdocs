@@ -196,3 +196,5 @@ There actually **is** a "don't bankrupt me" setting, although it's a pain to fin
 ## Update July 2025
 
 Google is making BigQuery safer by default from September 2025, introducing daily usage limits for new projects. If you’re concerned about runaway costs, see my latest post: [BigQuery, safer by default from September 2025](../2025-07-17-bigquery-will-be-safer-by-default/index.md) for details on the new quota system.
+
+For a different kind of cloud cost surprise, see how I used [AWS billing to track down resources left running after a CDC project](../2025-02-09-using-aws-billing-to-track-down-lost-resources/index.md).
