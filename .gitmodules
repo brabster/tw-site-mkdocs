@@ -1,4 +1,3 @@
-[submodule ".agent-system/xubuntu-workstation"]
-	path = .agent-system/xubuntu-workstation
-	url = https://github.com/brabster/xubuntu-workstation.git
-	branch = copilot/brabster-xubuntu-workstation-100-use-contribute-kn
+[submodule ".agent-system/agent-knowledge"]
+	path = .agent-system/agent-knowledge
+	url = https://github.com/brabster/agent-knowledge.git

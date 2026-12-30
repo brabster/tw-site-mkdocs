@@ -1,8 +1,17 @@
 # Repository knowledge
 
-This wiki holds knowledge specific to this site and complements the general workflow guidance in `.agent-system/xubuntu-workstation/docs/wiki`. Keep repository conventions here rather than in the shared submodule.
+This wiki holds knowledge specific to this site and complements the general workflow guidance in `.agent-system/agent-knowledge/wiki`. Keep repository conventions here rather than in the shared submodule.
 
 - [RSS feeds](rss.md): build, post-processing and feed requirements.
+- [Decisions](decisions/0001-knowledge-base-without-copilot-memory.md): this repository disables Copilot memory and relies on the wikis for durable guidance.
+
+## Planning and interaction
+
+Before implementation, offer a plan for review and wait for approval unless
+the user has explicitly authorised implementation. Apply this to straightforward
+tasks as well as complex ones. This takes precedence over shared guidance that
+permits proceeding immediately for narrow tasks.
+
 ## Content discovery and editorial review
 
 Use the Markdown sources as the starting point, not just categories, existing
