@@ -6,6 +6,10 @@ description: "Review substantial updates to blog posts and reading guides, with 
 
 Substantive updates to existing content and reading guides are recorded here. This log starts in December 2026; it is not a complete history of earlier changes.
 
+## 31 December 2026
+
+- **Codespaces:** Restored the original configuration links in the [one-year review](posts/2025-06-07-my-year-with-github-codespaces/index.md#example-setup) and explained why a new cross-repository grant needs a new Codespace, not a rebuild.
+
 ## 28 December 2026
 
 - **Change data capture:** Added a [reading guide](guides/change-data-capture.md) and forward links from [DMS setup](posts/2024-05-21-cdc-with-aws-dms/index.md), [transactions](posts/2024-05-28-exploring-transactions-in-cdc/index.md), [disambiguation](posts/2024-06-04-disambiguating-transactions-in-change-data-capture/index.md) and [latest and historical state](posts/2024-06-30-cdc-latest-and-historical/index.md). Clarified the introduction to [primary-key changes](posts/2024-06-12-breaking-cdc-with-primary-keys/index.md) to acknowledge that before-image columns can help. [View the changes](https://github.com/brabster/tw-site-mkdocs/commit/0976395da49dd370167af7a6c791f40a93f4bfc6).

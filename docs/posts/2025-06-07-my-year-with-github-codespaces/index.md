@@ -68,7 +68,7 @@ I've also found that the GitHub Copilot AI assistant works just fine in a Codesp
 
 ## Example setup
 
-The devcontainer setup for this website's repo is an example. [`devcontainer.json`](https://github.com/brabster/tw-site-mkdocs/blob/main/.devcontainer/devcontainer.json) points to a Dockerfile, setups up githooks and grants read access to a private fork of my mkdocs theme. Things are locked down by default and I need to explicity add permissions.
+Here's the devcontainer setup I used for this blog at the time. [`devcontainer.json`](https://github.com/brabster/tw-site-mkdocs/blob/d947402c1c08576946034a68dd3cf7dc91ad12e0/.devcontainer/devcontainer.json) pointed to a Dockerfile, set up Git hooks and requested read access to a private fork of my MkDocs theme. I had to authorise that extra access.
 
 ```json
 {
@@ -88,7 +88,7 @@ The devcontainer setup for this website's repo is an example. [`devcontainer.jso
 }
 ```
 
-The associated [Dockerfile](https://github.com/brabster/tw-site-mkdocs/blob/main/.devcontainer/Dockerfile) just updates the OS and installs a few packages related to image optimisation.
+The associated [Dockerfile](https://github.com/brabster/tw-site-mkdocs/blob/d947402c1c08576946034a68dd3cf7dc91ad12e0/.devcontainer/Dockerfile) used a Python base image and installed a few packages for image optimisation.
 
 ```dockerfile
 FROM mcr.microsoft.com/devcontainers/python:3
@@ -99,6 +99,8 @@ RUN apt-get update && \
 ```
 
 I did not want to install those packages on my local machine, as I felt I couldn't justify the risk just to optimise my blog images, but in a Codespace, I don't see much risk. If one of those packages is compromised the bad actors might get credentials that let them read my private fork of my theme. Much less scary then the same compromise on my local machine.
+
+**Update December 2026:** I later needed write access to another repository to push a change and open a pull request. The old Codespace could read the repository, but Git refused the push. Creating a new Codespace from the branch with the permission change let me push and open the pull request. If you change which repositories a Codespace can access, [create a new Codespace rather than rebuilding the old one](https://docs.github.com/en/codespaces/managing-your-codespaces/managing-repository-access-for-your-codespaces#creating-codespaces-with-custom-permissions).
 
 Onto the rainclouds.
 

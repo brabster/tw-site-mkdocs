@@ -1,4 +1,15 @@
 {
-  "build": { "dockerfile": "Dockerfile" },
-  "postCreateCommand": "git submodule update --init --recursive && git config --local core.hooksPath .githooks/"
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "brabster/agent-knowledge": {
+          "permissions": {
+            "contents": "write",
+            "pull_requests": "write"
+          }
+        }
+      }
+    }
+  }
 }
