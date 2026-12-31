@@ -5,7 +5,7 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
 # Portfolio
 
 <div class="grid cards" markdown>
-  - ![Profile photo for Paul Brabban](../assets/images/profile_small.gif) Paul Brabban, Lead Consultant at [Equal Experts](https://www.equalexperts.com/blog/author/paul-brabban/)
+  - ![Profile photo for Paul Brabban](../assets/images/profile_small.gif) Paul Brabban, Lead Consultant at [Equal Experts](https://www.equalexperts.com/)
 
     ---
 
@@ -27,16 +27,20 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
 
 ## Talks and projects 
 
-- [Content at Equal Experts](https://equalexperts.com)
-  - [Data pipeline playbook](https://data-pipeline.playbook.ee/)
-  - [MLOps playbook](https://mlops.playbook.ee/)
+- [Content at Equal Experts](https://www.equalexperts.com/)
+  - [Data Pipelines playbook](https://playbooks.equalexperts.com/data-pipeline) and [MLOps playbook](https://playbooks.equalexperts.com/mlops-playbook) - Co-authored playbooks
   - [Case study: The art of cloud search: How John Lewis & Partners led the way](https://www.equalexperts.com/case-study/the-art-of-cloud-search-how-john-lewis-partners-led-the-way/)
-  - [Blog posts](https://www.equalexperts.com/blog/author/paul-brabban/)
+  - [UDF Nirvana? A new way to integrate UDFs into the dbt ecosystem](https://www.equalexperts.com/blog/tech-focus/udf-nirvana-a-new-way-to-integrate-udfs-into-the-dbt-ecosystem/) - March 2024
+  - [Can dbt macros replace UDFs in AWS Athena?](https://www.equalexperts.com/blog/tech-focus/macros-vs-udfs-in-dbt-aws-athena/) - May 2023
+  - [Testing and deploying UDFs with dbt](https://www.equalexperts.com/blog/our-thinking/testing-and-deploying-udfs-with-dbt/) - March 2022
+  - [From software engineering to data engineering](https://www.equalexperts.com/blog/tech-focus/from-software-engineering-to-data-engineering-with-paul-brabban/) - Interview - December 2021
+  - [Data tips: the data warehouse](https://www.equalexperts.com/blog/our-thinking/data-tips-the-data-warehouse/) - September 2021
+  - [Five more practices for a successful data pipeline project](https://www.equalexperts.com/blog/our-thinking/five-more-practices-that-will-ensure-a-successful-data-pipeline-project/) - June 2021
 - [A year with GitHub Codespaces](../posts/2025-06-07-my-year-with-github-codespaces/index.md) - Development workflow retrospective with a startup demo - June 2025
-- [This machine learning business](https://brabster.github.io/talk-ml-intro/#/) - [ExpertTalks recording](https://www.equalexperts.com/expert-talks/summer-series-this-machine-learning-business/) - 2020
+- [This machine learning business](https://brabster.github.io/talk-ml-intro/) - Slides for the [ExpertTalks event](https://www.equalexperts.com/blog/events/summer-series-this-machine-learning-business/) - August 2020
 - [Writing for Dunnhumby's engineering blog](../posts/2018-10-21-writing-for-dunnhumby/index.md) - Scala pipelines and live streaming demos - Autumn 2018
-- [Introduction to feature selection](https://www.kaggle.com/paulbrabban/intro-to-feature-selection) - Machine Learning Workshop - March 2018
-- [k-nearest neighbour workshop](https://github.com/defshef/dojo-knn) - Machine Learning Workshop - Feb 2018
+- [Introduction to feature selection](https://www.kaggle.com/code/paulbrabban/intro-to-feature-selection) - Machine Learning Workshop - March 2018
+- [k-nearest neighbour workshop](https://github.com/defshef/dojo-knn) and [slides](https://defshef.github.io/dojo-knn/presentation/build/) - Machine Learning Workshop - Feb 2018
 - [Sky Betting & Gaming engineering blog](https://sbg-technology.starsquare.co.uk/authors/paul-brabban/) - July 2017
   - [Fixing Agile in International Data Engineering](https://sbg-technology.starsquare.co.uk/2017/07/28/intl-data-agile/)
   - [Avoid CloudFormation Distress with this One Weird Trick!](https://sbg-technology.starsquare.co.uk/2017/07/18/aws-cf-race-condition/)
