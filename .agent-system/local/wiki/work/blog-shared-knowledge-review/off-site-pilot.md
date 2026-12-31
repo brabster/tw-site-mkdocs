@@ -30,3 +30,5 @@ reviewed end to end and no shared-wiki change is proposed from this pilot yet.
 
 The two accessible articles from Sky Betting & Gaming are reviewed separately
 in [the Sky Betting & Gaming findings](sky-betting-and-gaming.md).
+The [expanded off-site review](off-site-review.md) covers the portfolio and
+publisher material found after this pilot.
