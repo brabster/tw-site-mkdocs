@@ -30,13 +30,16 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
 - [Content at Equal Experts](https://www.equalexperts.com/)
   - [Data Pipelines playbook](https://playbooks.equalexperts.com/data-pipeline) and [MLOps playbook](https://playbooks.equalexperts.com/mlops-playbook) - Co-authored playbooks
   - [Case study: The art of cloud search: How John Lewis & Partners led the way](https://www.equalexperts.com/case-study/the-art-of-cloud-search-how-john-lewis-partners-led-the-way/)
+  - [AI-assisted threat modelling](https://www.equalexperts.com/blog/ai/ai-assisted-threat-modelling/) with a [video walkthrough](https://www.youtube.com/watch?v=gJW2rhlbhCQ) - October 2025
   - [UDF Nirvana? A new way to integrate UDFs into the dbt ecosystem](https://www.equalexperts.com/blog/tech-focus/udf-nirvana-a-new-way-to-integrate-udfs-into-the-dbt-ecosystem/) - March 2024
   - [Can dbt macros replace UDFs in AWS Athena?](https://www.equalexperts.com/blog/tech-focus/macros-vs-udfs-in-dbt-aws-athena/) - May 2023
   - [Testing and deploying UDFs with dbt](https://www.equalexperts.com/blog/our-thinking/testing-and-deploying-udfs-with-dbt/) - March 2022
   - [From software engineering to data engineering](https://www.equalexperts.com/blog/tech-focus/from-software-engineering-to-data-engineering-with-paul-brabban/) - Interview - December 2021
   - [Data tips: the data warehouse](https://www.equalexperts.com/blog/our-thinking/data-tips-the-data-warehouse/) - September 2021
   - [Five more practices for a successful data pipeline project](https://www.equalexperts.com/blog/our-thinking/five-more-practices-that-will-ensure-a-successful-data-pipeline-project/) - June 2021
-- [A year with GitHub Codespaces](../posts/2025-06-07-my-year-with-github-codespaces/index.md) - Development workflow retrospective with a startup demo - June 2025
+- [A year with GitHub Codespaces](../posts/2025-06-07-my-year-with-github-codespaces/index.md) - Development workflow retrospective with a [demo of reopening a Codespace](https://www.youtube.com/watch?v=4sDDyr3Uhak) - June 2025
+- [dbt Core template for BigQuery](https://www.youtube.com/watch?v=KQg6D0Mkyks) - Video walkthrough from local setup to the first tested build, with [notes on dependency management](../posts/2024-05-01-how-i-do-python-supply-chain-security/index.md#templating) - May 2024
+- [Automating my laptop setup](../posts/2024-03-01-automated-laptop-build-conclusion/index.md) - [Video walkthrough](https://www.youtube.com/watch?v=CyuGg4F850g) of a fresh Xubuntu install and Ansible setup - March 2024
 - [This machine learning business](https://brabster.github.io/talk-ml-intro/) - Slides for the [ExpertTalks event](https://www.equalexperts.com/blog/events/summer-series-this-machine-learning-business/) - August 2020
 - [Writing for Dunnhumby's engineering blog](../posts/2018-10-21-writing-for-dunnhumby/index.md) - Scala pipelines and live streaming demos - Autumn 2018
 - [Introduction to feature selection](https://www.kaggle.com/code/paulbrabban/intro-to-feature-selection) - Machine Learning Workshop - March 2018
