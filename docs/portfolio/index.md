@@ -31,6 +31,7 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
   - [Data Pipelines playbook](https://playbooks.equalexperts.com/data-pipeline) and [MLOps playbook](https://playbooks.equalexperts.com/mlops-playbook) - Co-authored playbooks
   - [Case study: The art of cloud search: How John Lewis & Partners led the way](https://www.equalexperts.com/case-study/the-art-of-cloud-search-how-john-lewis-partners-led-the-way/)
   - [AI-assisted threat modelling](https://www.equalexperts.com/blog/ai/ai-assisted-threat-modelling/) with a [video walkthrough](https://www.youtube.com/watch?v=gJW2rhlbhCQ) - October 2025
+  - [Generative engine optimisation is here: What it means for retail marketing](https://www.equalexperts.com/blog/data-ai/generative-engine-optimisation-retail-marketing/) - July 2025
   - [UDF Nirvana? A new way to integrate UDFs into the dbt ecosystem](https://www.equalexperts.com/blog/tech-focus/udf-nirvana-a-new-way-to-integrate-udfs-into-the-dbt-ecosystem/) - March 2024
   - [Can dbt macros replace UDFs in AWS Athena?](https://www.equalexperts.com/blog/tech-focus/macros-vs-udfs-in-dbt-aws-athena/) - May 2023
   - [Testing and deploying UDFs with dbt](https://www.equalexperts.com/blog/our-thinking/testing-and-deploying-udfs-with-dbt/) - March 2022
