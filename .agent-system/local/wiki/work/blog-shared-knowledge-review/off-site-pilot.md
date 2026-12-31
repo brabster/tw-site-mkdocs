@@ -27,3 +27,6 @@ Prefer author-held article drafts or exports and a transcript, captions or
 timestamped notes from the video. Keep raw source copies out of the committed
 review and cite short passages or timestamps in the findings. No source was
 reviewed end to end and no shared-wiki change is proposed from this pilot yet.
+
+The two accessible articles from Sky Betting & Gaming are reviewed separately
+in [the Sky Betting & Gaming findings](sky-betting-and-gaming.md).
