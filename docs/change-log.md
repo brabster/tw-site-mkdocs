@@ -9,6 +9,11 @@ Substantive updates to existing content and reading guides are recorded here. Th
 ## 31 December 2026
 
 - **Codespaces:** Restored the original configuration links in the [one-year review](posts/2025-06-07-my-year-with-github-codespaces/index.md#example-setup) and explained why a new cross-repository grant needs a new Codespace, not a rebuild.
+- **Portfolio:** Updated the [portfolio](portfolio/index.md) with the restored Sky Betting & Gaming author page and both articles, the Dunnhumby writing roundup and the Codespaces retrospective with its demo.
+- **Portfolio:** Restored links to the Equal Experts playbooks, added individual articles and a data engineering interview, and distinguished the machine learning event page from its available slides.
+- **Portfolio:** Added the Equal Experts article on AI-assisted threat modelling and video links for the threat-modelling, Codespaces, dbt BigQuery and Ansible walkthroughs to the [portfolio](portfolio/index.md).
+- **Portfolio:** Added historical talks, writing and meetup work from crossedstreams.com to the [portfolio](portfolio/index.md), including the MSc dissertation announcement.
+- **Portfolio:** Added the Equal Experts article on generative engine optimisation for retail marketing to the [portfolio](portfolio/index.md).
 
 ## 28 December 2026
 

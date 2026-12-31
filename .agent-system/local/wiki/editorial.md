@@ -152,3 +152,7 @@ source review. Check access and privacy before sharing search data externally.
   See [External link checks](../../../README.md#checking-external-links) for
   checker coverage and CI reports. A failed request needs investigation, not
   automatic treatment as a broken link.
+- When formatting conveys meaning, verify the structure in the generated HTML
+  or deploy preview. For example, check that grouped portfolio links render
+  as child list items rather than top-level bullets. A passing build and
+  correct link targets do not verify nesting.
