@@ -43,7 +43,7 @@ and demos were not run.
 | [Crucible][crucible] | Author's project README reviewed, not a codebase or compatibility audit. | “Testing a Resource Type” and encoding examples distinguish the Clojure representation from the generated CloudFormation shape; neither proves provisioning or runtime behaviour. |
 | [The art of cloud search][john-lewis] | Publisher case study for a portfolio engagement; not bylined as Paul's writing. Body reviewed as context. | “Peak 2018 at 1%”, “Peak 2019 at 100%” and results connect small rollout, fallback and measured outcomes. Business numbers are reported/estimated team outcomes, not individually attributed results or causal proof. |
 | [Tracking of physical locations][patent] | Public bibliographic record and abstract inspected; names Paul as co-inventor. Not a full patent/claim analysis or personal steering. | The portfolio's 2011 date is the priority year; the linked application publication is 2014. Inventorship does not establish sole authorship or adoption. |
-| [Pattern recognition in computer system events][thesis] | Existing portfolio dissertation entry; publisher's PDF did not resolve in the web tool and timed out on a direct check. | Not reviewed. Obtain an author copy or a verified institutional replacement. |
+| [Pattern recognition in computer system events][thesis] | Existing dissertation entry; the [author's announcement][cs-thesis] was reviewed, but a recheck of the university PDF timed out. | The portfolio now links to the announcement, not a full-text copy. Obtain an author copy or a verified institutional replacement before reviewing the dissertation. |
 | Dunnhumby Scala and streaming-demo articles | Both publisher pages returned HTTP 403 in the [pilot](off-site-pilot.md). | The Scala on-site counterpart is not a substitute for checking the off-site additions; no content evidence yet for the separate demo article. |
 | [Codespaces startup demo][video-codespaces] | Author-supplied timestamped transcript reviewed. Public playback and captions remain unverified. | A previously used, stopped Codespace is reopened, not created (0:00-0:26). The editor and terminal state return and dependency updates are reported running (0:33-0:49). The author opens a forwarded documentation preview (0:49-1:36) and shows a watch rebuild after a title edit; the old page URL briefly stops resolving before the updated page is found (1:37-2:01). This illustrates one unsped session on the author's UK broadband, not a local-versus-remote benchmark or evidence of fresh provisioning speed. It corroborates the [retrospective](../../../../../docs/posts/2025-06-07-my-year-with-github-codespaces/index.md#the-network-tether); no shared change. |
 | [First look at GitHub Codespaces][video-trial] | User-supplied summary reviewed alongside the [2024 trial post](../../../../../docs/posts/2024-04-23-codespaces/index.md); no transcript or independent playback. | The reported workflow spans initial setup in a Python 3.11 dev container, read approval for the then-private MkDocs theme dependency, a forwarded local preview, and a separate Netlify build check through a pull request. The summary distinguishes initial setup from a faster restart and notes clipboard access as a concern, also documented in the post. This is historical workflow evidence, not current setup advice or a timing benchmark. It illustrates why a resumed workspace does not verify first-run access and why the local preview and hosted build are distinct checks; no shared change. |
@@ -60,8 +60,23 @@ The first Codespaces trial remains linked from its post because a second
 portfolio link would overlap the retrospective. The WorkSpaces recording
 stays with the trial post, where it has context as an earlier experiment.
 
+## Crossedstreams archive: first pass
+
+The [live sitemap](https://crossedstreams.com/sitemap.xml) returned 128 unique
+URLs: 120 dated posts and eight other pages. It matches the pasted inventory's
+listed counts, not its stated total of 96. Sitemap `lastmod` is not a publication
+date. This pass read five portfolio pages and three posts, not the full archive.
+
+| Source | Finding and disposition |
+|---|---|
+| [Portfolio overview](https://crossedstreams.com/portfolio-2/) and [presentations and workshops](https://crossedstreams.com/portfolio/talks-and-presentations/) | The archive documents the March 2017 Sheffield DevOps CloudFormation talk; the original deck loaded and included the linked slide. It dates kNN workshop appearances to 2017 at (def shef) and 2018 at SheffieldML and Manchester Lambda Lounge, without giving a month for each. The AWS Lambda and feature-selection entries already exist in the current portfolio. |
+| [SheffieldML](https://crossedstreams.com/portfolio/sheffieldml/) and [(def shef)](https://crossedstreams.com/portfolio/def-shef/) | The first-person pages date the start of SheffieldML to November 2017 and the handover of (def shef) organiser duties to June 2016. Added as historical community work, without implying either role is current. |
+| [Continuous Integration for Researchers?](https://crossedstreams.com/2016/01/17/continuous-integration-for-researchers/) and [dissertation announcement][cs-thesis] | The CI article uses the dissertation to distinguish a written method from independently rerunning code with the data, configuration and exact dependencies. It says the original code and data could not be shared. The article proposes a workflow; it does not demonstrate that the research was reproduced. Added the article and discovery link to the portfolio. Corroborates recording resolved versions and verifying outcomes; no new shared rule. |
+| [Crucible](https://crossedstreams.com/portfolio/crucible/) and [Easier Clojure Releases without Commits](https://crossedstreams.com/2018/04/18/easier-clojure-releases-without-commits/) | The release write-up contrasts source-writing release automation with deriving the artifact version from a tag on a green revision. It illustrates keeping unnecessary source-write credentials out of CI. Linked under Crucible as a 2018 case study, not a recommendation to use the old tooling. |
+
 The outstanding known sources are the two Dunnhumby texts and the
-dissertation. A list of former publisher URLs or a channel/playlist index
+dissertation full text. The rest of the Crossedstreams archive has not been
+read. A list of former publisher URLs or a channel/playlist index
 would help distinguish Paul's material from similarly named works and
 third-party recommendations without treating search results as a complete
 corpus.
@@ -96,6 +111,7 @@ corpus.
 [knn]: https://github.com/defshef/dojo-knn
 [patent]: https://patents.google.com/patent/US20140051463
 [thesis]: https://studentnet.cs.manchester.ac.uk/resources/library/thesis_abstracts/MSc12/FullText/Brabban-Paul-fulltext.pdf
+[cs-thesis]: https://crossedstreams.com/2013/08/08/finishing-my-msc-dissertation/
 [video-codespaces]: https://www.youtube.com/watch?v=4sDDyr3Uhak
 [video-trial]: https://www.youtube.com/watch?v=88sPBtJp6gA
 [video-laptop]: https://www.youtube.com/watch?v=CyuGg4F850g

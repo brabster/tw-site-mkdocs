@@ -43,14 +43,21 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
 - [This machine learning business](https://brabster.github.io/talk-ml-intro/) - Slides for the [ExpertTalks event](https://www.equalexperts.com/blog/events/summer-series-this-machine-learning-business/) - August 2020
 - [Writing for Dunnhumby's engineering blog](../posts/2018-10-21-writing-for-dunnhumby/index.md) - Scala pipelines and live streaming demos - Autumn 2018
 - [Introduction to feature selection](https://www.kaggle.com/code/paulbrabban/intro-to-feature-selection) - Machine Learning Workshop - March 2018
-- [k-nearest neighbour workshop](https://github.com/defshef/dojo-knn) and [slides](https://defshef.github.io/dojo-knn/presentation/build/) - Machine Learning Workshop - Feb 2018
+- [k-nearest neighbour workshop](https://github.com/defshef/dojo-knn) and [slides](https://defshef.github.io/dojo-knn/presentation/build/) - Presented at (def shef) in 2017, then at SheffieldML and Manchester Lambda Lounge in 2018
 - [Sky Betting & Gaming engineering blog](https://sbg-technology.starsquare.co.uk/authors/paul-brabban/) - July 2017
   - [Fixing Agile in International Data Engineering](https://sbg-technology.starsquare.co.uk/2017/07/28/intl-data-agile/)
   - [Avoid CloudFormation Distress with this One Weird Trick!](https://sbg-technology.starsquare.co.uk/2017/07/18/aws-cf-race-condition/)
+- [Infrastructure as Code with AWS CloudFormation](https://brabster.github.io/talk-cloudformation-intro/build/index.html#/online) - Sheffield DevOps talk slides - March 2017
 - [Introduction to AWS Lambda](https://brabster.github.io/talk-awslambda-intro/) - DevOps Talk - July 2016
-- [Crucible](https://github.com/brabster/crucible) - CloudFormation Templates in Clojure - April 2016
-- [Pattern recognition in computer system events](https://studentnet.cs.manchester.ac.uk/resources/library/thesis_abstracts/MSc12/FullText/Brabban-Paul-fulltext.pdf) - MSc. Dissertation - 2013
+- [Crucible](https://github.com/brabster/crucible) - CloudFormation templates in Clojure - April 2016. See also my [2018 write-up on releasing Crucible](https://crossedstreams.com/2018/04/18/easier-clojure-releases-without-commits/).
+- [Continuous Integration for Researchers?](https://crossedstreams.com/2016/01/17/continuous-integration-for-researchers/) - What it takes to reproduce a research result from its code, data and environment - January 2016
+- Pattern recognition in computer system events - MSc dissertation, 2013 ([announcement](https://crossedstreams.com/2013/08/08/finishing-my-msc-dissertation/))
 - [Tracking of physical locations](https://patents.google.com/patent/US20140051463) - Patent - 2011
+
+## Community
+
+- [SheffieldML](https://crossedstreams.com/portfolio/sheffieldml/) - Started a machine learning meetup in November 2017.
+- [(def shef)](https://crossedstreams.com/portfolio/def-shef/) - Took over organising the Sheffield functional programming meetup in June 2016.
 
 ## CV
 
