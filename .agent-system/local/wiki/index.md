@@ -3,7 +3,8 @@
 This wiki holds knowledge specific to this site and complements the general workflow guidance in `.agent-system/agent-knowledge/wiki`. Keep repository conventions here rather than in the shared submodule.
 
 - [RSS feeds](rss.md): build, post-processing and feed requirements.
-- [Decisions](decisions/0001-knowledge-base-without-copilot-memory.md): this repository disables Copilot memory and relies on the wikis for durable guidance.
+- [Adding blog images](images.md): follow this when the author adds an image file or asks to add one to a post.
+- [Decisions](decisions/index.md): local decisions about Copilot memory and image optimisation.
 
 ## Planning and interaction
 

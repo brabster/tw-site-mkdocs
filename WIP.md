@@ -1,65 +1,50 @@
-# WIP: Codespace write access to the shared agent-knowledge wiki
+# Codespace handoff: Shared agent knowledge
 
-Branch: `codespaces/agent-knowledge-permissions` (one commit ahead of `main`,
-`7dc1058`). Delete this file before merging.
+Branch: `codespaces/agent-knowledge-permissions`. Remove this handoff and
+its patch from the branch before merging it into the blog's main branch.
 
-## Goal
+## What is ready
 
-Let agents working in this repository's Codespaces propose changes back to the
-shared wiki at `brabster/agent-knowledge` (push a branch, open a PR), instead
-of only consuming it as a read-only submodule.
+- The local wiki documents on-demand image optimisation, including ADR 0002
+  and reviewed research findings. Leave published images alone. Do not restore
+  the old Dockerfile, startup command or image hook for this work.
+- The [shared draft patch](.agent-system/local/wiki/work/agent-knowledge-trial.patch)
+  includes three guidance changes, three corresponding evaluation scenarios
+  and a Python cache ignore rule. The four integrity tests passed; the scenarios
+  have not been tested with a live agent.
+- The blog still records shared commit `99f4015f146a59b0c6036e6ec7188ecc3e94bea2`.
+  The shared draft is a local trial, not a change to that pin. The raw
+  research uploads and generated Git LFS hook wrappers were not committed.
 
-## Done so far (commit 7dc1058)
+## Resume in the other Codespace
 
-- `.devcontainer/devcontainer.json`: added
-  `customizations.codespaces.repositories["brabster/agent-knowledge"]` with
-  `contents`, `issues` and `pull_requests` set to `write`.
-- `.gitmodules`: replaced the `.agent-system/xubuntu-workstation` submodule
-  (pinned to a `copilot/...` branch) with `.agent-system/agent-knowledge`,
-  pinned to `99f4015` (upstream `main` at the time of writing, PR
-  brabster/agent-knowledge#7 "Migrate the wiki bundles to OKF 0.3").
-- `.github/copilot/settings.json`: `{"memory": false}`, with rationale in
-  `.agent-system/local/wiki/decisions/0001-knowledge-base-without-copilot-memory.md`.
-- `.agent-system/local/wiki/index.md`: points at the new submodule path, links
-  the ADR, adds a "plan first, wait for approval" rule.
-- `AGENTS.md`: rewritten bootstrap for the new submodule, including a
-  once-per-session check for whether the pin can advance.
+1. Update the blog branch and run these commands from its root. Start with a
+   clean shared checkout and no existing `docs/consumer-knowledge-trial`
+   branch. If that branch already exists, inspect it before applying anything.
 
-## Observed state (Codespace `ideal-umbrella-749r9gqqcpp4`, 2026-12-30)
+   ```sh
+   git submodule update --init -- .agent-system/agent-knowledge
+   git -C .agent-system/agent-knowledge switch -c docs/consumer-knowledge-trial \
+     99f4015f146a59b0c6036e6ec7188ecc3e94bea2
+   git -C .agent-system/agent-knowledge am \
+     "$(pwd)/.agent-system/local/wiki/work/agent-knowledge-trial.patch"
+   (cd .agent-system/agent-knowledge && python3 -m unittest discover -s tests -v)
+   ```
 
-- `gh auth status` shows `gh` is using the Codespace `GITHUB_TOKEN`.
-- `gh api repos/brabster/agent-knowledge --jq .permissions` returns
-  `push: true`, so the permission grant appears to be in effect. A real push
-  to agent-knowledge from this Codespace has not yet been attempted.
-- The submodule was not initialised when the Codespace started (see the
-  `postCreateCommand` regression below); it was initialised manually with
-  `git submodule update --init -- .agent-system/agent-knowledge`.
-- Upstream agent-knowledge has no open PRs and no unmerged branches; nothing
-  from this repository has been pushed there yet.
+2. Verify Git write access without creating a branch on GitHub:
 
-## Known regressions introduced by 7dc1058
+   ```sh
+   git -C .agent-system/agent-knowledge push --dry-run --no-verify origin \
+     HEAD:refs/heads/docs/consumer-knowledge-trial
+   ```
 
-The `devcontainer.json` rewrite replaced the whole file rather than adding to
-it, so two things from `main` were dropped and need restoring:
+   In the previous Codespace this returned HTTP 403, even though repository
+   metadata reported `push: true`. That Codespace was created before the
+   additional grant was committed. GitHub only offers the grant when creating
+   a Codespace from a branch containing the configuration; rebuilding an
+   existing Codespace does not grant access.
 
-1. `"build": { "dockerfile": "Dockerfile" }` and the `Dockerfile` itself,
-   which installed `webp`, `imagemagick` and `bash-completion` for the image
-   optimisation plugin. `cwebp` and `convert` are absent in this Codespace.
-2. `"postCreateCommand": "git submodule update --init --recursive && git config --local core.hooksPath .githooks/"`.
-   Without it the submodule is not initialised and the `.githooks/pre-commit`
-   hook is not active (`git config --local core.hooksPath` is unset).
-
-## Next steps
-
-1. Restore the `build` block, `Dockerfile` and `postCreateCommand` in
-   `.devcontainer/devcontainer.json` alongside the new `customizations` block.
-2. Rebuild the Codespace and confirm: submodule initialised, hooks path set,
-   `cwebp`/`convert` present, `gh api .../permissions` still shows
-   `push: true`.
-3. Prove the write path end to end: from `.agent-system/agent-knowledge`,
-   create a throwaway branch, push it, open and then close a PR with `gh`.
-   Delete the branch afterwards.
-4. Decide and document (in the local wiki or shared wiki) the workflow for
-   proposing knowledge back: branch naming, PR expectations, and that the
-   submodule pin in this repository is only advanced by a separate reviewed PR.
-5. Remove this file, then open the PR for this branch against `main`.
+3. If the dry run passes and the draft is ready to publish, push
+   `docs/consumer-knowledge-trial` to `brabster/agent-knowledge` and open its
+   PR there. Do not stage the blog's changed submodule pointer. Advance the
+   pin through a separate reviewed change after the shared PR merges.
