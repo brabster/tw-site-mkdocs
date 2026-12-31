@@ -32,11 +32,14 @@ description: "Explore Paul Brabban's consulting portfolio, including data engine
   - [MLOps playbook](https://mlops.playbook.ee/)
   - [Case study: The art of cloud search: How John Lewis & Partners led the way](https://www.equalexperts.com/case-study/the-art-of-cloud-search-how-john-lewis-partners-led-the-way/)
   - [Blog posts](https://www.equalexperts.com/blog/author/paul-brabban/)
+- [A year with GitHub Codespaces](../posts/2025-06-07-my-year-with-github-codespaces/index.md) - Development workflow retrospective with a startup demo - June 2025
 - [This machine learning business](https://brabster.github.io/talk-ml-intro/#/) - [ExpertTalks recording](https://www.equalexperts.com/expert-talks/summer-series-this-machine-learning-business/) - 2020
-- [Dunnhumby's data science and engineering blog](https://medium.com/@paul.brabban) - Blog Posts - Autumn 2018
+- [Writing for Dunnhumby's engineering blog](../posts/2018-10-21-writing-for-dunnhumby/index.md) - Scala pipelines and live streaming demos - Autumn 2018
 - [Introduction to feature selection](https://www.kaggle.com/paulbrabban/intro-to-feature-selection) - Machine Learning Workshop - March 2018
 - [k-nearest neighbour workshop](https://github.com/defshef/dojo-knn) - Machine Learning Workshop - Feb 2018
-- [Sky Betting and Gaming Tech Blog](https://engineering.skybettingandgaming.com/authors/#paul_brabban) - Blog Posts - July 2017
+- [Sky Betting & Gaming engineering blog](https://sbg-technology.starsquare.co.uk/authors/paul-brabban/) - July 2017
+  - [Fixing Agile in International Data Engineering](https://sbg-technology.starsquare.co.uk/2017/07/28/intl-data-agile/)
+  - [Avoid CloudFormation Distress with this One Weird Trick!](https://sbg-technology.starsquare.co.uk/2017/07/18/aws-cf-race-condition/)
 - [Introduction to AWS Lambda](https://brabster.github.io/talk-awslambda-intro/) - DevOps Talk - July 2016
 - [Crucible](https://github.com/brabster/crucible) - CloudFormation Templates in Clojure - April 2016
 - [Pattern recognition in computer system events](https://studentnet.cs.manchester.ac.uk/resources/library/thesis_abstracts/MSc12/FullText/Brabban-Paul-fulltext.pdf) - MSc. Dissertation - 2013

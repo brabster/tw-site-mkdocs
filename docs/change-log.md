@@ -9,6 +9,7 @@ Substantive updates to existing content and reading guides are recorded here. Th
 ## 31 December 2026
 
 - **Codespaces:** Restored the original configuration links in the [one-year review](posts/2025-06-07-my-year-with-github-codespaces/index.md#example-setup) and explained why a new cross-repository grant needs a new Codespace, not a rebuild.
+- **Portfolio:** Updated the [portfolio](portfolio/index.md) with the restored Sky Betting & Gaming author page and both articles, the Dunnhumby writing roundup and the Codespaces retrospective with its demo.
 
 ## 28 December 2026
 
