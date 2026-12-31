@@ -5,7 +5,6 @@
         "brabster/agent-knowledge": {
           "permissions": {
             "contents": "write",
-            "issues": "write",
             "pull_requests": "write"
           }
         }
