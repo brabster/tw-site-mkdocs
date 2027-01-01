@@ -42,7 +42,7 @@ Each approach runs in its own job on a GitHub Actions `ubuntu-slim` runner with 
 The rows are grouped by approach, not ranked. The bars use fixed scales of 5GB for peak process memory and 60 seconds for mean load time; shorter is better. The scatter plot above shows the same two measures together.
 
 | Approach | Peak memory (5GB scale) | Mean load time (60s scale) | Mean lookup |
-| --- | ---: | ---: | ---: |
+| --- | :--- | :--- | ---: |
 | `dbm` (JSON values) | <meter min="0" max="5" value="0.01" aria-label="Peak memory: 0.01GB of 5GB"></meter> 0.01GB | <meter min="0" max="60" value="0.9" aria-label="Mean load time: 0.9 seconds of 60"></meter> 0.9s | 0.012ms |
 | `shelve` | <meter min="0" max="5" value="0.01" aria-label="Peak memory: 0.01GB of 5GB"></meter> 0.01GB | <meter min="0" max="60" value="0.8" aria-label="Mean load time: 0.8 seconds of 60"></meter> 0.8s | 0.007ms |
 | `pickle` | <meter min="0" max="5" value="0.95" aria-label="Peak memory: 0.95GB of 5GB"></meter> 0.95GB | <meter min="0" max="60" value="2.0" aria-label="Mean load time: 2.0 seconds of 60"></meter> 2.0s | 0.003ms |
