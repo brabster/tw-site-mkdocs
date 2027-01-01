@@ -161,3 +161,7 @@ source review. Check access and privacy before sharing search data externally.
   or deploy preview. For example, check that grouped portfolio links render
   as child list items rather than top-level bullets. A passing build and
   correct link targets do not verify nesting.
+- For inline table graphics, use consistent scales and aligned baselines,
+  retain readable values and accessible labels, and explain ordering. Check
+  alignment in the rendered table at normal and narrow widths; variable-width
+  labels can shift right-aligned bars.
