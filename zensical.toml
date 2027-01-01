@@ -9,6 +9,7 @@ Views expressed are my own and may not represent those of my employer or other a
 <a href="/change-log/">Change log</a>
 """
 not_in_nav = "change-log.md"
+exclude_docs = "posts/**/_notes/"
 extra_css = ["stylesheets/extra.css"]
 watch = ["snippets"]
 

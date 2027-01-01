@@ -1,5 +1,6 @@
 import shutil
 import subprocess
+import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -42,6 +43,33 @@ class InternalLinkTests(unittest.TestCase):
                 parser.feed((SITE / source.lstrip("/") / "index.html").read_text(encoding="utf-8"))
                 self.assertIn(target, [urljoin(source, href) for href in parser.links])
                 self.assertTrue((SITE / target.lstrip("/") / "index.html").is_file())
+
+    def test_post_notes_are_excluded_from_the_site(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            shutil.copy(ROOT / "zensical.toml", root)
+            shutil.copytree(ROOT / "snippets", root / "snippets")
+            shutil.copytree(ROOT / "overrides", root / "overrides")
+            docs = root / "docs"
+            docs.mkdir()
+            (docs / "index.md").write_text("# Home\n", encoding="utf-8")
+            post = docs / "posts" / "2027-01-01-test"
+            notes = post / "_notes" / "nested"
+            notes.mkdir(parents=True)
+            (post / "index.md").write_text(
+                "---\ntitle: Test post\ndate: 2027-01-01\n---\n\nPublished post.\n",
+                encoding="utf-8",
+            )
+            (notes / "transcript.md").write_text("private transcript marker", encoding="utf-8")
+            (notes / "attachment.txt").write_text("private attachment marker", encoding="utf-8")
+
+            subprocess.run(["zensical", "build", "--strict"], cwd=root, check=True)
+            output_files = [path for path in (root / "site").rglob("*") if path.is_file()]
+            self.assertTrue(any("Published post." in path.read_text(encoding="utf-8")
+                                for path in output_files if path.suffix == ".html"))
+            for path in output_files:
+                self.assertNotIn(b"private transcript marker", path.read_bytes())
+                self.assertNotIn(b"private attachment marker", path.read_bytes())
 
 
 if __name__ == "__main__":

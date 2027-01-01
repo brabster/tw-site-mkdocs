@@ -42,6 +42,9 @@ and site configuration lives in [`zensical.toml`](../../../zensical.toml).
   relevant date, version or setup. Do not turn a single result into a
   guarantee or update a claim without evidence. Use relevant search terms
   naturally, link to useful sources and invite feedback where it fits.
+- For benchmark posts, check individual results and failure logs, round from
+  raw measurements, and distinguish incomplete runs or possible causes from
+  established outcomes.
 - Act as an editor: suggest changes that preserve the author's voice and
   preferences. Look for useful cross-references in both directions. For
   older advice that is still useful in context, suggest a dated update
@@ -68,6 +71,8 @@ and site configuration lives in [`zensical.toml`](../../../zensical.toml).
 - Treat [`new_post.py`](../../../new_post.py) as scaffolding, not a finished
   post. Replace its placeholder prose and images, remove unused placeholders
   and fill in missing front matter before publication.
+- Working notes can stay in a post's `_notes/` directory. The site build
+  excludes that directory and its contents; this does not keep them out of Git.
 
 ## Content discovery and editorial review
 
@@ -156,3 +161,7 @@ source review. Check access and privacy before sharing search data externally.
   or deploy preview. For example, check that grouped portfolio links render
   as child list items rather than top-level bullets. A passing build and
   correct link targets do not verify nesting.
+- For inline table graphics, use consistent scales and aligned baselines,
+  retain readable values and accessible labels, and explain ordering. Check
+  alignment in the rendered table at normal and narrow widths; variable-width
+  labels can shift right-aligned bars.
