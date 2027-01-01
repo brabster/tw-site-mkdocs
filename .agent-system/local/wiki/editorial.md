@@ -42,6 +42,9 @@ and site configuration lives in [`zensical.toml`](../../../zensical.toml).
   relevant date, version or setup. Do not turn a single result into a
   guarantee or update a claim without evidence. Use relevant search terms
   naturally, link to useful sources and invite feedback where it fits.
+- For benchmark posts, check individual results and failure logs, round from
+  raw measurements, and distinguish incomplete runs or possible causes from
+  established outcomes.
 - Act as an editor: suggest changes that preserve the author's voice and
   preferences. Look for useful cross-references in both directions. For
   older advice that is still useful in context, suggest a dated update
