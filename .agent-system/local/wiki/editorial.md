@@ -68,6 +68,8 @@ and site configuration lives in [`zensical.toml`](../../../zensical.toml).
 - Treat [`new_post.py`](../../../new_post.py) as scaffolding, not a finished
   post. Replace its placeholder prose and images, remove unused placeholders
   and fill in missing front matter before publication.
+- Working notes can stay in a post's `_notes/` directory. The site build
+  excludes that directory and its contents; this does not keep them out of Git.
 
 ## Content discovery and editorial review
 
